@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Lumban Sopian — Technology & Security Executive",
-    "description": "Lumban Sopian — technology and security executive with 18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Proven outcomes in resilience, regulatory compliance, and cost optimization.",
+    "title": "Lumban Sopian - Technology & Security Executive",
+    "description": "Lumban Sopian - technology and security executive with 18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Proven outcomes in resilience, regulatory compliance, and cost optimization.",
     "socialDescription": "18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Measurable outcomes in resilience, compliance, and cost.",
     "url": "https://lumbans.github.io/resume/",
     "jobTitle": "Technology & Security Executive (Division Head)",
@@ -24,7 +24,7 @@
     "email": "lumban.sopian@msn.com",
     "phone": "+6282122428287",
     "linkedin": "https://www.linkedin.com/in/lumbans",
-    "github": "https://github.com/lumbans",
+    "github": "https://www.github.com/lumbans",
     "location": "Tangerang, Indonesia",
     "locationLong": "Tangerang, Banten, Indonesia"
   },
@@ -809,10 +809,17 @@
     "educationTitle": "Education",
     "education": [
       {
+        "degree": "Master of Business Administration",
+        "institution": "University of the People",
+        "period": "2025 - Present",
+        "status": "Current Studies",
+        "description": "MBA program focused on strategic management and technology leadership."
+      },
+      {
         "degree": "Master of Computer Science",
         "institution": "Binus University",
-        "period": "2025 - 2026",
-        "status": "Completed",
+        "period": "2025 - Present",
+        "status": "Current Studies",
         "description": "Advanced computer science program focusing on modern software engineering and technology leadership."
       },
       {
