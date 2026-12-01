@@ -1,0 +1,1008 @@
+{
+  "meta": {
+    "title": "Lumban Sopian — Technology & Security Executive",
+    "description": "Lumban Sopian — technology and security executive with 18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Proven outcomes in resilience, regulatory compliance, and cost optimization.",
+    "socialDescription": "18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Measurable outcomes in resilience, compliance, and cost.",
+    "url": "https://lumbans.github.io/resume/",
+    "jobTitle": "Technology & Security Executive (Division Head)",
+    "employer": "PT Bank Multiarta Sentosa Tbk",
+    "knowsAbout": [
+      "Cybersecurity",
+      "Cloud Architecture",
+      "DevSecOps",
+      "Platform Engineering",
+      "Technology Governance",
+      "Banking Technology",
+      "Digital Transformation"
+    ]
+  },
+  "profile": {
+    "firstName": "Lumban",
+    "lastName": "Sopian",
+    "photo": "images/professional-headshot.jpg",
+    "cvFile": "Lumban-Sopian-CV.pdf",
+    "email": "lumban.sopian@msn.com",
+    "phone": "+6282122428287",
+    "linkedin": "https://www.linkedin.com/in/lumbans",
+    "github": "https://github.com/lumbans",
+    "location": "Tangerang, Indonesia",
+    "locationLong": "Tangerang, Banten, Indonesia"
+  },
+  "hero": {
+    "navLabel": "About",
+    "headline": "Strategic IT Executive | Division Head | DevOps & Cloud Architecture Leader",
+    "background": "images/hero-background.jpg",
+    "paragraphs": [
+      "Technology & security executive with **18+ years** building and securing mission-critical platforms in regulated banking and fintech. I lead at the intersection of cybersecurity, cloud, and platform engineering — translating regulatory and resilience mandates into measurable business outcomes.",
+      "Currently serving as **Division Head** at PT Bank Multiarta Sentosa Tbk, responsible for enterprise security strategy, technology governance, regulatory compliance, and digital transformation programs.",
+      "Proven track record leading engineering organizations of up to **70+ professionals** and managing technology budgets of up to **USD 10M+**, while delivering 40% reduction in security incidents, 30% cloud cost optimization, 50% MTTR improvement, and sustained 99.95%+ service availability."
+    ],
+    "primaryButton": "Get In Touch",
+    "secondaryButton": "View Experience",
+    "cvButton": "Download CV",
+    "badges": [
+      {
+        "icon": "Shield",
+        "value": "99.95%",
+        "label": "Service Availability"
+      },
+      {
+        "icon": "Cloud",
+        "value": "30%",
+        "label": "Cloud Cost Saved"
+      },
+      {
+        "icon": "Users",
+        "value": "70+",
+        "label": "Engineers Led"
+      }
+    ]
+  },
+  "metrics": {
+    "visible": true,
+    "navLabel": "Impact",
+    "title": "Executive Impact",
+    "highlight": "at a Glance",
+    "subtitle": "A snapshot of measurable outcomes delivered across 18+ years of technology, security, and platform leadership.",
+    "showInNav": false,
+    "items": [
+      {
+        "icon": "Briefcase",
+        "value": 18,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "+",
+        "label": "Years Experience",
+        "sublabel": "Banking · Fintech · Cloud"
+      },
+      {
+        "icon": "Users",
+        "value": 70,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "+",
+        "label": "Engineers Led",
+        "sublabel": "Peak org: SRE, QA, DevOps"
+      },
+      {
+        "icon": "DollarSign",
+        "value": 10,
+        "decimals": 0,
+        "prefix": "$",
+        "suffix": "M+",
+        "label": "Budget Managed",
+        "sublabel": "Peak annual infrastructure"
+      },
+      {
+        "icon": "Globe",
+        "value": 50,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "M+",
+        "label": "Users Served",
+        "sublabel": "National digital payments"
+      },
+      {
+        "icon": "Activity",
+        "value": 99.95,
+        "decimals": 2,
+        "prefix": "",
+        "suffix": "%",
+        "label": "Service Availability",
+        "sublabel": "Critical banking services"
+      },
+      {
+        "icon": "TrendingDown",
+        "value": 40,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "%",
+        "label": "Fewer Incidents",
+        "sublabel": "Via DevSecOps & Zero Trust"
+      },
+      {
+        "icon": "Cloud",
+        "value": 30,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "%",
+        "label": "Cloud Cost Saved",
+        "sublabel": "Sustained FinOps discipline"
+      },
+      {
+        "icon": "Timer",
+        "value": 50,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "%",
+        "label": "MTTR Improvement",
+        "sublabel": "Faster incident recovery"
+      }
+    ],
+    "outcomes": {
+      "title": "Measurable Outcomes",
+      "subtitle": "Improvement deltas delivered across initiatives (%)",
+      "items": [
+        {
+          "name": "MTTR ↓",
+          "value": 50
+        },
+        {
+          "name": "Security incidents ↓",
+          "value": 40
+        },
+        {
+          "name": "Cloud cost ↓",
+          "value": 30
+        },
+        {
+          "name": "Latency ↓",
+          "value": 25
+        },
+        {
+          "name": "Network perf ↑",
+          "value": 20
+        }
+      ]
+    },
+    "scale": {
+      "title": "Scale of Platforms Operated",
+      "subtitle": "Users / daily-active users served per role",
+      "items": [
+        {
+          "name": "LinkAja",
+          "value": 50,
+          "display": "50M+ users"
+        },
+        {
+          "name": "Bank Jago",
+          "value": 2,
+          "display": "2M+ DAU"
+        },
+        {
+          "name": "Lyte",
+          "value": 1,
+          "display": "1M+ DAU"
+        }
+      ]
+    },
+    "footnote": "Team and budget figures reflect peak career scope; outcome metrics reflect results delivered in specific roles. Detailed in the experience and projects below."
+  },
+  "experience": {
+    "visible": true,
+    "navLabel": "Experience",
+    "title": "Professional",
+    "highlight": "Experience",
+    "subtitle": "18+ years of strategic leadership in IT, driving digital transformation and innovation across financial institutions and technology companies",
+    "showInNav": true,
+    "items": [
+      {
+        "title": "Senior Vice President – Division Head",
+        "company": "PT. Bank Multiarta Sentosa",
+        "period": "Sep 2023 – Present",
+        "icon": "Briefcase",
+        "metrics": [
+          {
+            "value": "$5M+",
+            "label": "Annual Security Budget"
+          },
+          {
+            "value": "40%",
+            "label": "Security Incidents Reduction"
+          },
+          {
+            "value": "99.95%",
+            "label": "System Availability"
+          }
+        ],
+        "achievements": [
+          "Own enterprise security and technology governance for a regulated bank, directing 20+ professionals across InfoSec, QA, IT GRC, and DevOps — accountable for security posture, regulatory standing, and operational resilience",
+          "Reduced security incidents by 40% through implementing enterprise-grade DevSecOps practices and automated threat detection systems",
+          "Orchestrated critical infrastructure migration from Direct Connect VGW to Transit Gateway, improving network performance by 20%",
+          "Established Zero Trust Architecture framework, achieving 99.95% system availability for critical banking services",
+          "Implemented comprehensive compliance program covering PCI DSS and OJK regulations, passing all external security audits"
+        ],
+        "technologies": [
+          "DevSecOps",
+          "Zero Trust Architecture",
+          "AWS Transit Gateway",
+          "PCI DSS",
+          "Enterprise Security"
+        ]
+      },
+      {
+        "title": "Principal DevOps Engineer",
+        "company": "Lyte Ventures Pte. Ltd",
+        "period": "Oct 2022 – Oct 2023",
+        "icon": "Cloud",
+        "metrics": [
+          {
+            "value": "1M+",
+            "label": "Daily Active Users"
+          },
+          {
+            "value": "30%",
+            "label": "Cost Reduction"
+          },
+          {
+            "value": "4h→30m",
+            "label": "Provisioning Time"
+          }
+        ],
+        "achievements": [
+          "Architected and implemented scalable cloud-native solutions using AWS CDK with C#, serving 1M+ daily active users",
+          "Reduced cloud operational costs by 30% through infrastructure optimization and automated resource scaling policies",
+          "Conducted comprehensive security assessments and implemented DevSecOps best practices, achieving SOC 2 compliance",
+          "Designed Infrastructure as Code (IaC) templates for automated deployment, reducing provisioning time from 4 hours to 30 minutes"
+        ],
+        "technologies": [
+          "AWS CDK",
+          "C#",
+          "Infrastructure as Code",
+          "DevSecOps",
+          "SOC 2 Compliance"
+        ]
+      },
+      {
+        "title": "VP - IT Service & Infrastructure Division Head",
+        "company": "PT Bank Jago Tbk",
+        "period": "Dec 2021 – Dec 2022",
+        "icon": "Server",
+        "metrics": [
+          {
+            "value": "2M+",
+            "label": "Daily Active Users"
+          },
+          {
+            "value": "30%",
+            "label": "Incident Reduction"
+          },
+          {
+            "value": "<1h",
+            "label": "Recovery Time"
+          }
+        ],
+        "achievements": [
+          "Managed hybrid infrastructure and led server room migrations as Head of IT Security, sustaining 99.9% uptime for critical banking services",
+          "Coordinated disaster recovery simulations, improving system resilience by 25%",
+          "Led the enterprise-wide rollout of Endpoint Protection and Data Loss Prevention (DLP)"
+        ],
+        "technologies": [
+          "InfoSec",
+          "Trend Micro DLP & Endpoint Protection",
+          "VMware",
+          "SolarWinds",
+          "GCP",
+          "GKE",
+          "Cloudflare"
+        ]
+      },
+      {
+        "title": "Vice President - DevOps Division Head",
+        "company": "PT Fintek Karya Nusantara (LinkAja)",
+        "period": "Aug 2019 – Oct 2021",
+        "icon": "GitBranch",
+        "metrics": [
+          {
+            "value": "70+",
+            "label": "Team Members"
+          },
+          {
+            "value": "$10M+",
+            "label": "Annual Budget"
+          },
+          {
+            "value": "50M+",
+            "label": "Users Served"
+          }
+        ],
+        "achievements": [
+          "Directed a 70+ person engineering organization (SRE, QA, Automation, Monitoring) and a $10M+ infrastructure budget for a national digital-payments platform",
+          "Implemented comprehensive CI/CD pipelines using GitLab CI, Helm Charts, and Kubernetes on AWS EKS, serving 50M+ users",
+          "Improved system stability and reduced downtime by 35% through proactive monitoring and automated incident response",
+          "Completed full digital payment platform migration and CI/CD implementation in 18 months, supporting 300% user growth"
+        ],
+        "technologies": [
+          "GitLab CI",
+          "Kubernetes",
+          "AWS EKS",
+          "Helm Charts",
+          "SRE",
+          "Automation Engineering"
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Selectively exploring executive technology leadership mandates",
+      "text": "Open to senior leadership roles and board-level advisory where security, cloud, and platform engineering are central to the business strategy.",
+      "button": "Start a Conversation"
+    }
+  },
+  "projects": {
+    "visible": true,
+    "navLabel": "Projects",
+    "title": "Featured",
+    "highlight": "Projects",
+    "subtitle": "Strategic initiatives framed as case studies — the problem, the objective, the architecture, the outcome, and what each one taught.",
+    "showInNav": true,
+    "items": [
+      {
+        "title": "National Digital-Payments Platform Scale-Up",
+        "context": "PT Fintek Karya Nusantara (LinkAja)",
+        "category": "Platform Engineering",
+        "problem": "A legacy payment infrastructure could not absorb explosive user growth. Release cadence was slow, operations were largely manual, and downtime risk threatened a nationally critical service.",
+        "objective": "Modernize to a cloud-native, observable platform able to scale past 50M+ users while improving resilience and accelerating delivery — and build the engineering organization to operate it.",
+        "solution": [
+          "Re-architected to containerized microservices on Kubernetes (AWS EKS) with Helm-based release management",
+          "Implemented end-to-end CI/CD with GitLab CI to standardize and accelerate deployments",
+          "Stood up proactive monitoring and incident response (SRE practices) for early detection and fast recovery",
+          "Designed the org across SRE, QA, Automation, and Monitoring — scaling the team to 70+ professionals"
+        ],
+        "technologies": [
+          "Kubernetes",
+          "AWS EKS",
+          "GitLab CI",
+          "Helm",
+          "SRE",
+          "Microservices"
+        ],
+        "outcomes": [
+          {
+            "value": "50M+",
+            "label": "Users served"
+          },
+          {
+            "value": "300%",
+            "label": "User growth supported"
+          },
+          {
+            "value": "35%",
+            "label": "Downtime reduction"
+          },
+          {
+            "value": "18 mo",
+            "label": "Full migration"
+          }
+        ],
+        "lessons": "Platform modernization and organizational design must evolve together. Observability is not an add-on — it is the prerequisite that makes operating at national scale sustainable.",
+        "icon": "Rocket"
+      },
+      {
+        "title": "Zero Trust & DevSecOps in Regulated Banking",
+        "context": "PT Bank Multiarta Sentosa Tbk",
+        "category": "Security Leadership",
+        "problem": "A growing threat surface met strict OJK and PCI DSS obligations, while security was perceived as a delivery bottleneck slowing the business down.",
+        "objective": "Embed security directly into the delivery pipeline, satisfy regulators with auditable controls, and sustain availability for critical banking services.",
+        "solution": [
+          "Established a Zero Trust Architecture framework across critical banking systems",
+          "Integrated automated threat detection and DevSecOps controls into the delivery pipeline",
+          "Built an IT GRC function aligning controls with PCI DSS and OJK regulatory requirements",
+          "Directed 20+ professionals across InfoSec, QA, IT GRC, and DevOps to own security posture"
+        ],
+        "technologies": [
+          "Zero Trust",
+          "DevSecOps",
+          "PCI DSS",
+          "OJK Compliance",
+          "Threat Detection"
+        ],
+        "outcomes": [
+          {
+            "value": "40%",
+            "label": "Fewer security incidents"
+          },
+          {
+            "value": "99.95%",
+            "label": "Service availability"
+          },
+          {
+            "value": "100%",
+            "label": "External audits passed"
+          },
+          {
+            "value": "20+",
+            "label": "Specialists directed"
+          }
+        ],
+        "lessons": "Automated, auditable controls reconcile the apparent tension between speed and compliance. Security embedded in the pipeline becomes an enabler of delivery, not a gate against it.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Enterprise Cloud & Network Modernization",
+        "context": "Cross-organization · CDN & Core Network",
+        "category": "Cloud Architecture",
+        "problem": "A legacy Akamai CDN and Direct Connect VGW network introduced latency, heavy manual effort, and limited scalability for a critical banking environment.",
+        "objective": "Reduce latency and operational cost and improve network performance — with zero downtime during the transition.",
+        "solution": [
+          "Migrated 100+ assets from Akamai to AWS CloudFront with DNS cut-over to Route 53",
+          "Re-architected core connectivity from Direct Connect VGW to AWS Transit Gateway",
+          "Codified the target state in Terraform for repeatable, reviewable infrastructure",
+          "Executed a blue-green strategy to guarantee continuity for live banking traffic"
+        ],
+        "technologies": [
+          "AWS CloudFront",
+          "Route 53",
+          "Transit Gateway",
+          "Terraform",
+          "Blue-Green"
+        ],
+        "outcomes": [
+          {
+            "value": "25%",
+            "label": "Latency reduction"
+          },
+          {
+            "value": "60%",
+            "label": "Less manual effort"
+          },
+          {
+            "value": "20%",
+            "label": "Network performance"
+          },
+          {
+            "value": "0",
+            "label": "Downtime"
+          }
+        ],
+        "lessons": "Blue-green cut-over combined with infrastructure-as-code turns high-stakes migrations into low-risk, reversible operations — essential when the workload cannot pause.",
+        "icon": "Network"
+      },
+      {
+        "title": "Cloud Cost Optimization as an Operating Discipline",
+        "context": "Lyte Ventures Pte. Ltd",
+        "category": "Cloud & FinOps",
+        "problem": "Cloud spend was climbing at 1M+ daily active users, while slow manual provisioning constrained the pace of delivery.",
+        "objective": "Cut cloud cost without sacrificing performance, and dramatically shorten provisioning time — while meeting SOC 2 obligations.",
+        "solution": [
+          "Built Infrastructure-as-Code templates (AWS CDK with C#) for automated, consistent provisioning",
+          "Implemented automated resource scaling policies tuned to real demand",
+          "Embedded DevSecOps best practices to achieve and sustain SOC 2 compliance",
+          "Operationalized cost visibility so efficiency became a continuous practice, not a cleanup"
+        ],
+        "technologies": [
+          "AWS CDK",
+          "C#",
+          "Infrastructure as Code",
+          "Auto-scaling",
+          "SOC 2"
+        ],
+        "outcomes": [
+          {
+            "value": "30%",
+            "label": "Cloud cost reduction"
+          },
+          {
+            "value": "4h → 30m",
+            "label": "Provisioning time"
+          },
+          {
+            "value": "1M+",
+            "label": "Daily active users"
+          },
+          {
+            "value": "SOC 2",
+            "label": "Compliance achieved"
+          }
+        ],
+        "lessons": "Cost efficiency is an operating model owned by leadership, not a quarterly exercise. Automation that ties spend to real demand keeps savings durable.",
+        "icon": "Wallet"
+      }
+    ],
+    "footnote": "Additional case studies available on request during conversations."
+  },
+  "skills": {
+    "visible": true,
+    "navLabel": "Skills",
+    "title": "Technical",
+    "highlight": "Expertise",
+    "subtitle": "Comprehensive technical skills across cloud platforms, security, DevOps, and leadership gained through 18+ years of hands-on experience",
+    "showInNav": true,
+    "mapTitle": "Capability Map",
+    "mapText": "Relative depth across core domains — expressed as proficiency tiers, not self-rated percentages.",
+    "tiers": {
+      "expert": "Sets direction, owns outcomes at scale",
+      "advanced": "Leads delivery hands-on with autonomy",
+      "proficient": "Operates effectively and guides others"
+    },
+    "categories": [
+      {
+        "title": "Cloud Platforms",
+        "shortName": "Cloud",
+        "icon": "Cloud",
+        "color": "cyan",
+        "description": "Multi-cloud architecture and platform expertise",
+        "skills": [
+          {
+            "name": "AWS (EC2, S3, EKS, Lambda, CloudFormation)",
+            "tier": "Expert",
+            "description": "Advanced cloud architecture and service management"
+          },
+          {
+            "name": "Google Cloud Platform (GCP)",
+            "tier": "Advanced",
+            "description": "Multi-cloud implementation and migration"
+          },
+          {
+            "name": "Multi-cloud Architecture",
+            "tier": "Expert",
+            "description": "Cross-platform integration and optimization"
+          },
+          {
+            "name": "Hybrid Cloud Strategy",
+            "tier": "Advanced",
+            "description": "On-premise to cloud transformation"
+          }
+        ]
+      },
+      {
+        "title": "DevOps & Automation",
+        "shortName": "DevOps",
+        "icon": "Settings",
+        "color": "blue",
+        "description": "Continuous integration, deployment, and infrastructure automation",
+        "skills": [
+          {
+            "name": "CI/CD (GitLab CI, Jenkins)",
+            "tier": "Expert",
+            "description": "Automated deployment pipelines"
+          },
+          {
+            "name": "Infrastructure as Code (Terraform, Ansible)",
+            "tier": "Expert",
+            "description": "Automated infrastructure provisioning"
+          },
+          {
+            "name": "Kubernetes (EKS/GKE)",
+            "tier": "Advanced",
+            "description": "Container orchestration and management"
+          },
+          {
+            "name": "Docker Containerization",
+            "tier": "Advanced",
+            "description": "Application containerization and optimization"
+          },
+          {
+            "name": "Helm Charts",
+            "tier": "Advanced",
+            "description": "Kubernetes package management"
+          }
+        ]
+      },
+      {
+        "title": "Security Leadership",
+        "shortName": "Security",
+        "icon": "Shield",
+        "color": "violet",
+        "description": "Enterprise security architecture and risk management",
+        "skills": [
+          {
+            "name": "DevSecOps Implementation",
+            "tier": "Expert",
+            "description": "Security integrated development practices"
+          },
+          {
+            "name": "Zero Trust Architecture",
+            "tier": "Expert",
+            "description": "Modern security framework implementation"
+          },
+          {
+            "name": "Enterprise Risk Management",
+            "tier": "Advanced",
+            "description": "Strategic risk assessment and mitigation"
+          },
+          {
+            "name": "Compliance (ISO 27001, PCI DSS)",
+            "tier": "Expert",
+            "description": "Regulatory compliance and governance"
+          },
+          {
+            "name": "Incident Response",
+            "tier": "Advanced",
+            "description": "Security incident management and recovery"
+          }
+        ]
+      },
+      {
+        "title": "Leadership & Strategy",
+        "shortName": "Leadership",
+        "icon": "Users",
+        "color": "indigo",
+        "description": "Team leadership, strategic planning, and business alignment",
+        "skills": [
+          {
+            "name": "Digital Transformation",
+            "tier": "Expert",
+            "description": "Leading organizational technology transformation"
+          },
+          {
+            "name": "Team Leadership (70+ members)",
+            "tier": "Expert",
+            "description": "Cross-functional team management"
+          },
+          {
+            "name": "Budget Management ($10M+)",
+            "tier": "Expert",
+            "description": "Financial planning and resource allocation"
+          },
+          {
+            "name": "Vendor Management",
+            "tier": "Advanced",
+            "description": "Strategic vendor relationships and partnerships"
+          },
+          {
+            "name": "IT Governance",
+            "tier": "Advanced",
+            "description": "Technology strategy and policy development"
+          }
+        ]
+      },
+      {
+        "title": "Monitoring & Observability",
+        "shortName": "Monitoring",
+        "icon": "Monitor",
+        "color": "teal",
+        "description": "System monitoring, analytics, and performance optimization",
+        "skills": [
+          {
+            "name": "Prometheus/Grafana",
+            "tier": "Advanced",
+            "description": "Infrastructure and application monitoring"
+          },
+          {
+            "name": "ELK Stack",
+            "tier": "Advanced",
+            "description": "Log aggregation and analysis"
+          },
+          {
+            "name": "Application Performance Monitoring",
+            "tier": "Advanced",
+            "description": "Performance tracking and optimization"
+          },
+          {
+            "name": "Infrastructure Monitoring",
+            "tier": "Expert",
+            "description": "System health and capacity planning"
+          },
+          {
+            "name": "Log Analytics",
+            "tier": "Advanced",
+            "description": "Data-driven operational insights"
+          }
+        ]
+      },
+      {
+        "title": "Programming & Scripting",
+        "shortName": "Programming",
+        "icon": "Code",
+        "color": "sky",
+        "description": "Development and automation scripting capabilities",
+        "skills": [
+          {
+            "name": "Python",
+            "tier": "Advanced",
+            "description": "Automation and data processing scripts"
+          },
+          {
+            "name": "Bash/Shell",
+            "tier": "Expert",
+            "description": "System administration and automation"
+          },
+          {
+            "name": "AWS CDK (C#)",
+            "tier": "Advanced",
+            "description": "Infrastructure as code development"
+          },
+          {
+            "name": "Infrastructure Automation",
+            "tier": "Advanced",
+            "description": "Automated deployment and configuration"
+          },
+          {
+            "name": "API Integration",
+            "tier": "Advanced",
+            "description": "System integration and data exchange"
+          }
+        ]
+      }
+    ]
+  },
+  "certifications": {
+    "visible": true,
+    "navLabel": "Certifications",
+    "title": "Certifications &",
+    "highlight": "Education",
+    "subtitle": "Continuous professional development through industry certifications, formal education, and ongoing commitment to technology excellence",
+    "showInNav": true,
+    "certificatesTitle": "Professional Certifications",
+    "items": [
+      {
+        "name": "Indonesia Banking Risk Management Qualification 5 (BMSR Jenjang 5)",
+        "issuer": "Lembaga Sertifikasi Profesi Perbankan",
+        "year": "2024",
+        "status": "Certified",
+        "icon": "Shield",
+        "description": "Advanced certification in banking risk management and regulatory compliance for financial institutions.",
+        "skills": [
+          "Risk Management",
+          "Banking Compliance",
+          "Financial Regulations",
+          "OJK Compliance"
+        ]
+      },
+      {
+        "name": "System Analyst Certification",
+        "issuer": "BNSP (Badan Nasional Sertifikasi Profesi)",
+        "year": "2024",
+        "status": "Certified",
+        "icon": "FileText",
+        "description": "National professional certification for system analysis and design expertise.",
+        "skills": [
+          "System Analysis",
+          "System Design",
+          "Business Process",
+          "Technical Documentation"
+        ]
+      },
+      {
+        "name": "AWS Cloud Practitioner Certification",
+        "issuer": "Amazon Web Services",
+        "year": "2021",
+        "status": "Certified",
+        "icon": "Cloud",
+        "description": "Foundational certification demonstrating cloud concepts and AWS services knowledge.",
+        "skills": [
+          "AWS Services",
+          "Cloud Architecture",
+          "Cloud Security",
+          "Cost Optimization"
+        ]
+      },
+      {
+        "name": "AWS Solutions Architect Associates",
+        "issuer": "Amazon Web Services",
+        "year": "2026",
+        "status": "Certified",
+        "icon": "Cloud",
+        "description": "Advanced certification for designing distributed applications on AWS platform.",
+        "skills": [
+          "Solution Design",
+          "AWS Architecture",
+          "Scalability",
+          "High Availability"
+        ]
+      },
+      {
+        "name": "Chief Information Security Officer-C|CISO",
+        "issuer": "EC-COUNCIL",
+        "year": "2024",
+        "status": "Certified",
+        "icon": "Shield",
+        "description": "Global certification for information security management and governance.",
+        "skills": [
+          "Security Management",
+          "Risk Governance",
+          "Incident Response",
+          "Security Program"
+        ]
+      }
+    ],
+    "educationTitle": "Education",
+    "education": [
+      {
+        "degree": "Master of Business Administration",
+        "institution": "University of the People",
+        "period": "2025 - Present",
+        "status": "Current Studies",
+        "description": "MBA program focused on strategic management and technology leadership."
+      },
+      {
+        "degree": "Master of Computer Science",
+        "institution": "Binus University",
+        "period": "2025 - Present",
+        "status": "Current Studies",
+        "description": "Advanced computer science program focusing on modern software engineering and technology leadership."
+      },
+      {
+        "degree": "Bachelor of Information System",
+        "institution": "Nusa Mandiri University",
+        "period": "2021 - 2024",
+        "status": "Completed",
+        "description": "Comprehensive program in information systems management, database design, and business technology integration."
+      }
+    ],
+    "developmentTitle": "Professional Development",
+    "development": [
+      {
+        "title": "Technical Leadership",
+        "description": "Successfully led digital transformation initiatives across multiple organizations",
+        "icon": "Users"
+      },
+      {
+        "title": "Industry Recognition",
+        "description": "Invited speaker for DevOps and cybersecurity conferences",
+        "icon": "Award"
+      },
+      {
+        "title": "Community Contribution",
+        "description": "Active member of Indonesia DevOps Community",
+        "icon": "Users"
+      },
+      {
+        "title": "Innovation",
+        "description": "Developed proprietary automation frameworks reducing operational overhead by 25%+",
+        "icon": "TrendingUp"
+      }
+    ],
+    "statsTitle": "Continuous Learning Commitment",
+    "stats": [
+      {
+        "icon": "Trophy",
+        "value": "5+",
+        "label": "Certifications"
+      },
+      {
+        "icon": "GraduationCap",
+        "value": "3",
+        "label": "Degrees"
+      },
+      {
+        "icon": "TrendingUp",
+        "value": "18+",
+        "label": "Years Learning"
+      },
+      {
+        "icon": "Award",
+        "value": "4+",
+        "label": "Achievements"
+      }
+    ]
+  },
+  "insights": {
+    "visible": true,
+    "navLabel": "Insights",
+    "title": "Insights &",
+    "highlight": "Perspectives",
+    "subtitle": "Topics I speak and advise on — drawn from leading security, cloud, and platform engineering across regulated banking and fintech.",
+    "showInNav": true,
+    "linkLabel": "Discuss this topic",
+    "items": [
+      {
+        "category": "Security Leadership",
+        "format": "Perspective",
+        "title": "DevSecOps in Regulated Banking",
+        "abstract": "How to embed security into the delivery pipeline without slowing the business — aligning automated controls with OJK and PCI DSS obligations.",
+        "icon": "Shield",
+        "url": ""
+      },
+      {
+        "category": "Architecture",
+        "format": "Perspective",
+        "title": "Zero Trust for Financial Services",
+        "abstract": "A pragmatic path to Zero Trust in a regulated environment, and what it takes to sustain 99.95%+ availability for critical banking services.",
+        "icon": "Lock",
+        "url": ""
+      },
+      {
+        "category": "Platform Engineering",
+        "format": "Talk",
+        "title": "Engineering for Scale: Lessons from 50M+ Users",
+        "abstract": "Building and operating a national digital-payments platform through 300% growth — resilience, observability, and the org design behind it.",
+        "icon": "TrendingUp",
+        "url": ""
+      },
+      {
+        "category": "Cloud & FinOps",
+        "format": "Perspective",
+        "title": "Cloud Cost Optimization as a Leadership Discipline",
+        "abstract": "Why cost efficiency is an executive responsibility, not a quarterly cleanup — the operating model behind sustained 30% cloud savings.",
+        "icon": "Cloud",
+        "url": ""
+      }
+    ]
+  },
+  "recommendations": {
+    "visible": true,
+    "navLabel": "Recommendations",
+    "title": "",
+    "highlight": "Recommendations",
+    "subtitle": "Endorsements from leaders, peers, and teams across banking, fintech, and technology.",
+    "showInNav": false,
+    "items": [
+      {
+        "quote": "Lumban's tagline describes him as \"Just an ordinary person\", but he certainly anything but. Lumban is smart, driven and tenacious. I would often get an email or IM from him at odd hours, telling me that he'd finally worked out how to fix an issue or roll out a new system. He's been instrumental in helping us move and manage our services in AWS. I'm sorry to see him go, but wish him all the best for the future. I hope one day we'll work together again.",
+        "name": "Aaron Chipper",
+        "title": "CTO & Co-Founder at FrankieOne"
+      },
+      {
+        "quote": "Lumban has great grasp of Unix (namely Linux) systems and networks, and helped Multiply with the full automation of its server configuration and application deployments. Additionally, he worked (to great effect!) with the devs and other system administrators to keep the Multiply up and operational, even while under extreme loads.",
+        "name": "Kenneth Shaw",
+        "title": "Former CTO, Brankas & Multiply.com"
+      },
+      {
+        "quote": "Lumban is a very high skilled DevOps engineer. We worked together in Smartfren to setup Continuous Delivery process in the company. He like to share his knowledge to others. I have learn so much from him.",
+        "name": "Chrystiadi Harris",
+        "title": "AVP of Engineering at Tokopedia"
+      },
+      {
+        "quote": "I couldn't be more excited to recommend my friend, Lumban Sopian, for his incredible skills as a DevOps engineer. If you're looking for someone who truly knows the ins and outs of AWS, Lumban is your go-to person. While we worked together, Lumban consistently impressed me with his ability to streamline processes, troubleshoot issues, and find out-of-the-box solutions to any challenge. He's a natural problem solver with a positive attitude that's absolutely contagious.",
+        "name": "Ferbianto",
+        "title": "AI Native Engineer | Full-stack Software Engineer"
+      }
+    ],
+    "emptyText": "Colleagues, executives, and engineering teams I’ve worked with have shared recommendations on LinkedIn. References are available on request.",
+    "emptyButton": "Read recommendations on LinkedIn"
+  },
+  "contact": {
+    "visible": true,
+    "navLabel": "Contact",
+    "title": "Let's",
+    "highlight": "Connect",
+    "subtitle": "Open to strategic conversations around cloud, DevSecOps, digital transformation, and technology leadership.",
+    "showInNav": true,
+    "formEndpoint": "https://formspree.io/f/xojnenow",
+    "formTitle": "Send a Message",
+    "submitLabel": "Send Message",
+    "successText": "Message sent successfully.",
+    "errorText": "Something went wrong. Please try again.",
+    "infoTitle": "Contact Information",
+    "responseTitle": "Response Time",
+    "responseText": "Typical response within 24–48 hours."
+  },
+  "footer": {
+    "about": "Strategic IT Executive specializing in cybersecurity, cloud architecture, and digital transformation leadership.",
+    "tags": [
+      {
+        "icon": "Shield",
+        "label": "Cybersecurity"
+      },
+      {
+        "icon": "Cloud",
+        "label": "Cloud Architecture"
+      },
+      {
+        "icon": "GitBranch",
+        "label": "DevOps"
+      },
+      {
+        "icon": "Users",
+        "label": "Leadership"
+      }
+    ],
+    "highlightsTitle": "Professional Highlights",
+    "highlights": [
+      {
+        "value": "18+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "70+",
+        "label": "Team Members Led"
+      },
+      {
+        "value": "$10M+",
+        "label": "Budget Managed"
+      }
+    ],
+    "quote": "Driving digital transformation through strategic technology leadership, security excellence, and innovation that delivers measurable business value."
+  }
+}

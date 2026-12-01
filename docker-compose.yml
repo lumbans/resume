@@ -1,0 +1,118 @@
+# CMS ber-login (password + TOTP) untuk resume. Jalankan dari folder proyek. Untuk Linux di belakang proxy.
+#   1. Buat akun (sekali) : docker compose run --rm --build web node server/setup.mjs
+#   2. Jalankan           : docker compose up --build -d   -> http://localhost:8080/resume/admin/
+#   Port lain             : WEB_PORT=8081 (di shell atau .env)
+#   Branch tujuan         : GITHUB_BRANCH=cms-baru (bawaan)
+#   Pengembangan (opsional, web harus jalan):
+#                           docker compose --profile dev up --build dev -> http://localhost:5173/resume/admin/
+# Proxy dibaca dari HTTP_PROXY, HTTPS_PROXY, NO_PROXY di shell. Dengan sudo:
+#   sudo --preserve-env=HTTP_PROXY,HTTPS_PROXY,NO_PROXY docker compose up --build -d
+# CA diambil dari bundle sistem (ubah lewat variabel CA_BUNDLE bila perlu).
+x-proxy: &proxy
+  HTTP_PROXY: ${HTTP_PROXY:-}
+  HTTPS_PROXY: ${HTTPS_PROXY:-}
+  NO_PROXY: ${NO_PROXY:-localhost,127.0.0.1}
+
+services:
+  dev:
+    profiles: [dev]
+    network_mode: host
+    build:
+      context: .
+      network: host
+      args: *proxy
+      dockerfile_inline: |
+        FROM node:22-alpine
+        WORKDIR /app
+        RUN mkdir node_modules && chown node:node /app node_modules
+        USER node
+    secrets:
+      - corp_ca
+    command: sh -c "if [ -s /run/secrets/corp_ca ]; then export NODE_EXTRA_CA_CERTS=/run/secrets/corp_ca; fi; npm ci --ignore-scripts --no-audit --no-fund --fetch-retries=5 --maxsockets=5 --loglevel=http && npm run dev -- --host 127.0.0.1 --port 5173 --strictPort"
+    init: true
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+    environment:
+      <<: *proxy
+      CHOKIDAR_USEPOLLING: "true"
+      CMS_API_PORT: ${WEB_PORT:-8080}
+      NPM_CONFIG_REGISTRY: ${NPM_REGISTRY:-https://registry.npmjs.org/}
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+
+  web:
+    # Jaringan host (seperti saat build) agar proxy dan DNS host bisa dipakai. Server hanya mendengar di 127.0.0.1.
+    network_mode: host
+    build:
+      context: .
+      network: host
+      secrets:
+        - corp_ca
+      args:
+        <<: *proxy
+        NPM_CONFIG_REGISTRY: ${NPM_REGISTRY:-https://registry.npmjs.org/}
+      dockerfile_inline: |
+        FROM node:22-alpine AS build
+        WORKDIR /app
+        COPY package.json package-lock.json ./
+        ARG NPM_CONFIG_REGISTRY
+        RUN --mount=type=secret,id=corp_ca if [ -s /run/secrets/corp_ca ]; then export NODE_EXTRA_CA_CERTS=/run/secrets/corp_ca; fi; npm ci --ignore-scripts --no-audit --no-fund --fetch-retries=5 --maxsockets=5 --loglevel=http
+        COPY index.html vite.config.js tailwind.config.js postcss.config.js ./
+        COPY admin ./admin
+        COPY src ./src
+        COPY server ./server
+        COPY content ./content
+        COPY public ./public
+        COPY scripts ./scripts
+        COPY tests ./tests
+        RUN npm test && CMS_BUILD=1 npm run build
+
+        FROM node:22-alpine
+        WORKDIR /app
+        RUN mkdir /data && chown node:node /data && chmod 700 /data
+        COPY package.json ./
+        COPY server ./server
+        COPY src/shared ./src/shared
+        COPY --from=build /app/dist ./dist
+        USER node
+        CMD ["node", "server/index.mjs"]
+    secrets:
+      - corp_ca
+    environment:
+      HOST: 127.0.0.1
+      PORT: ${WEB_PORT:-8080}
+      GITHUB_OWNER: ${GITHUB_OWNER:-lumbans}
+      GITHUB_REPO: ${GITHUB_REPO:-resume}
+      GITHUB_BRANCH: ${GITHUB_BRANCH:-cms-baru}
+      # Node memakai proxy hanya bila NODE_USE_ENV_PROXY=1 (Node 22.21 atau lebih baru).
+      NODE_USE_ENV_PROXY: "1"
+      HTTP_PROXY: ${HTTP_PROXY:-}
+      HTTPS_PROXY: ${HTTPS_PROXY:-}
+      NO_PROXY: localhost,127.0.0.1,${NO_PROXY:-}
+      no_proxy: localhost,127.0.0.1,${NO_PROXY:-}
+      NODE_EXTRA_CA_CERTS: /run/secrets/corp_ca
+    volumes:
+      - cms_data:/data
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -Y off -q --spider http://127.0.0.1:$${PORT}/resume/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  node_modules:
+  cms_data:
+
+secrets:
+  corp_ca:
+    file: ${CA_BUNDLE:-/etc/ssl/certs/ca-certificates.crt}
