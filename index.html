@@ -1,77 +1,16 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0A192F" media="(prefers-color-scheme: dark)" />
-
-  <!-- No-flash theme bootstrap: apply saved/system theme before paint -->
-  <script>
-    (function () {
-      try {
-        var stored = localStorage.getItem('theme');
-        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (stored === 'dark' || (!stored && prefersDark)) {
-          document.documentElement.classList.add('dark');
-        }
-      } catch (e) {}
-    })();
-  </script>
-
-  <!-- Inter typeface -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
-
-  <title>Lumban Sopian — Technology & Security Executive</title>
-  <meta name="author" content="Lumban Sopian" />
-  <meta name="description"
-    content="Lumban Sopian — technology and security executive with 18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Proven outcomes in resilience, regulatory compliance, and cost optimization." />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Lumban Sopian — Technology & Security Executive" />
-  <meta property="og:description"
-    content="18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech. Measurable outcomes in resilience, compliance, and cost." />
-  <meta property="og:url" content="https://lumbans.github.io/resume/" />
-  <meta property="og:image" content="https://lumbans.github.io/resume/images/professional-headshot.jpg" />
-  <meta property="profile:first_name" content="Lumban" />
-  <meta property="profile:last_name" content="Sopian" />
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Lumban Sopian — Technology & Security Executive" />
-  <meta name="twitter:description"
-    content="18+ years leading cybersecurity, cloud, DevSecOps, and platform engineering across regulated banking and fintech." />
-  <meta name="twitter:image" content="https://lumbans.github.io/resume/images/professional-headshot.jpg" />
-
-  <link rel="canonical" href="https://lumbans.github.io/resume/" />
-  <link rel="icon" href="/resume/favicon.ico" />
-
-  <!-- Structured data: Person -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Lumban Sopian",
-    "jobTitle": "Technology & Security Executive (Division Head)",
-    "url": "https://lumbans.github.io/resume/",
-    "image": "https://lumbans.github.io/resume/images/professional-headshot.jpg",
-    "worksFor": { "@type": "Organization", "name": "PT Bank Multiarta Sentosa Tbk" },
-    "address": { "@type": "PostalAddress", "addressLocality": "Tangerang", "addressRegion": "Banten", "addressCountry": "ID" },
-    "sameAs": [
-      "https://www.linkedin.com/in/lumbans",
-      "https://github.com/lumbans"
-    ],
-    "knowsAbout": ["Cybersecurity", "Cloud Architecture", "DevSecOps", "Platform Engineering", "Technology Governance", "Banking Technology", "Digital Transformation"]
-  }
-  </script>
+  <title>%TITLE%</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script src="/theme.js"></script>
 </head>
-
 <body>
   <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
+  <script type="module" src="/src/site/main.jsx"></script>
 </body>
 </html>
