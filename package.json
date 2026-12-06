@@ -4,11 +4,11 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "pnpm install && vite",
-    "build": "pnpm install && rm -rf node_modules/.vite-temp && tsc -b && vite build",
-    "lint": "pnpm install && eslint .",
-    "preview": "pnpm install && vite preview",
-    "predeploy": "pnpm install",
+    "dev": "vite",
+    "build": "rm -rf node_modules/.vite-temp && tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "predeploy": "pnpm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
