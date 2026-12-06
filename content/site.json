@@ -537,10 +537,10 @@
       },
       {
         "title": "CYPINT — Cybersecurity Intelligence Platform",
-        "type": "Initiative",
+        "type": "Independent Initiative",
         "venue": "cypint.org",
         "year": "",
-        "authors": "",
+        "authors": "Founded and built independently by Lumban Sopian",
         "icon": "Globe",
         "abstract": "A platform that turns raw cybersecurity information into intelligence, structured learning, and better security decisions — spanning threat, vulnerability (CVE, EPSS, KEV), data-breach, and ransomware intelligence, with AI-assisted analysis and executive briefs.",
         "keywords": [
