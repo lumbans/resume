@@ -30,12 +30,11 @@
   },
   "hero": {
     "navLabel": "About",
-    "headline": "Strategic IT Executive | Division Head | DevOps & Cloud Architecture Leader",
+    "headline": "Technology & Cybersecurity Executive | Division Head | Enterprise Cloud & Digital Transformation",
     "background": "images/hero-background.jpg",
     "paragraphs": [
-      "Technology & security executive with **18+ years** building and securing mission-critical platforms in regulated banking and fintech. I lead at the intersection of cybersecurity, cloud, and platform engineering — translating regulatory and resilience mandates into measurable business outcomes.",
-      "Currently serving as **Division Head** at PT Bank Multiarta Sentosa Tbk, responsible for enterprise security strategy, technology governance, regulatory compliance, and digital transformation programs.",
-      "Proven track record leading engineering organizations of up to **70+ professionals** and managing technology budgets of up to **USD 10M+**, while delivering 40% reduction in security incidents, 30% cloud cost optimization, 50% MTTR improvement, and sustained 99.95%+ service availability."
+      "Technology & cybersecurity executive with **18+ years** securing and scaling mission-critical platforms in regulated banking and fintech. Currently **Division Head** at PT Bank Multiarta Sentosa Tbk, owning enterprise security strategy, technology governance, regulatory compliance, and digital transformation.",
+      "Led engineering organizations of up to **70+ professionals** and technology budgets of up to **USD 10M+**, delivering a 40% reduction in security incidents, 30% cloud cost optimization, 50% MTTR improvement, and sustained 99.95%+ service availability."
     ],
     "primaryButton": "Get In Touch",
     "secondaryButton": "View Experience",
@@ -349,16 +348,22 @@
       {
         "title": "National Digital-Payments Platform Scale-Up",
         "context": "PT Fintek Karya Nusantara (LinkAja)",
-        "category": "Platform Engineering",
+        "category": "Platform Engineering & Security",
         "problem": "A legacy payment infrastructure could not absorb explosive user growth. Release cadence was slow, operations were largely manual, and downtime risk threatened a nationally critical service.",
-        "objective": "Modernize to a cloud-native, observable platform able to scale past 50M+ users while improving resilience and accelerating delivery — and build the engineering organization to operate it.",
+        "objective": "Modernize to a cloud-native, observable platform able to scale past 50M+ users while improving resilience and accelerating delivery — with a solid cybersecurity foundation built in — and build the engineering organization to operate it.",
         "solution": [
+          "Built a solid cybersecurity foundation for the platform, protecting a nationally critical payment service as it scaled",
+          "Implemented RASP (Runtime Application Self-Protection) to detect and block attacks against applications at runtime",
+          "Designed and secured the hybrid infrastructure spanning cloud and on-premises environments",
           "Re-architected to containerized microservices on Kubernetes (AWS EKS) with Helm-based release management",
           "Implemented end-to-end CI/CD with GitLab CI to standardize and accelerate deployments",
           "Stood up proactive monitoring and incident response (SRE practices) for early detection and fast recovery",
           "Designed the org across SRE, QA, Automation, and Monitoring — scaling the team to 70+ professionals"
         ],
         "technologies": [
+          "Hybrid Infrastructure Security",
+          "RASP",
+          "Cybersecurity",
           "Kubernetes",
           "AWS EKS",
           "GitLab CI",
@@ -509,6 +514,50 @@
       }
     ],
     "footnote": "Additional case studies available on request during conversations."
+  },
+  "research": {
+    "visible": true,
+    "navLabel": "Research",
+    "title": "Research &",
+    "highlight": "Publications",
+    "subtitle": "Applied research and independent initiatives in Zero Trust, cyber risk, and security intelligence for regulated banking.",
+    "showInNav": true,
+    "linkLabel": "Read more",
+    "items": [
+      {
+        "title": "Risk Exposure and Zero Trust Maturity Assessment Using ISO/IEC 27005, CISA ZTMM, and PPTG: A Case Study of a Hybrid-Infrastructure Bank in Indonesia",
+        "type": "Journal Article",
+        "venue": "International Journal of Safety and Security Engineering (IJSSE)",
+        "year": "2026",
+        "authors": "Lumban Sopian, Nilo Legowo",
+        "icon": "FileText",
+        "abstract": "A qualitative case study of an Indonesian hybrid-infrastructure bank that combines an ISO/IEC 27005:2022 risk assessment with a CISA Zero Trust Maturity Model v2.0 assessment, benchmarked against NIST SP 800-207. Overall maturity averaged 2.77 of 4, and the findings show that readiness gaps are uneven and that aggregate scores can hide item-level weaknesses.",
+        "keywords": [
+          "Zero Trust Architecture",
+          "CISA ZTMM",
+          "ISO/IEC 27005",
+          "Banking Cybersecurity",
+          "Risk Assessment"
+        ],
+        "url": "https://doi.org/10.18280/ijsse.160909"
+      },
+      {
+        "title": "CYPINT — Cybersecurity Intelligence Platform",
+        "type": "Independent Initiative",
+        "venue": "cypint.org",
+        "year": "",
+        "authors": "Founded and built independently by Lumban Sopian",
+        "icon": "Globe",
+        "abstract": "A platform that turns raw cybersecurity information into intelligence, structured learning, and better security decisions — spanning threat, vulnerability (CVE, EPSS, KEV), data-breach, and ransomware intelligence, with AI-assisted analysis and executive briefs.",
+        "keywords": [
+          "Threat Intelligence",
+          "Vulnerability Intelligence",
+          "AI Analysis",
+          "Executive Brief"
+        ],
+        "url": "https://www.cypint.org/"
+      }
+    ]
   },
   "skills": {
     "visible": true,
