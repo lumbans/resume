@@ -16,8 +16,7 @@ export default function Hero({ data, profile, visible }) {
   return (
     <section id="hero" className="relative flex min-h-screen items-center overflow-hidden bg-slate-50 dark:bg-navy">
       <div aria-hidden="true" className="absolute inset-0 bg-cover bg-center brightness-[1.18]" style={bg && { backgroundImage: `url("${bg}")` }} />
-      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-white/40 dark:from-navy/90 dark:via-navy/75 dark:to-navy/45" />
-      <div aria-hidden="true" className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(at 14% 18%, rgba(37,99,235,.28) 0, transparent 45%), radial-gradient(at 84% 26%, rgba(217,70,239,.24) 0, transparent 45%), radial-gradient(at 60% 88%, rgba(124,58,237,.22) 0, transparent 45%), radial-gradient(at 92% 80%, rgba(6,182,212,.18) 0, transparent 45%)' }} />
+      <div aria-hidden="true" className="absolute inset-0 bg-platinum/85 dark:bg-navy/85" />
       <div className="container relative z-10 mx-auto px-6 pb-24 pt-28">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
