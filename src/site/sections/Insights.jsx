@@ -3,10 +3,10 @@ import Icon from '../../shared/Icon.jsx';
 import { isSafeLink } from '../../shared/urls.js';
 import { ExtLink, Reveal, Section, scrollToId } from '../ui.jsx';
 
-const COLORS = ['text-violet-600', 'text-indigo-600', 'text-cyan-600', 'text-sky-600'];
+const COLORS = ['text-gold-dark dark:text-gold-light', 'text-gold-dark dark:text-gold-light', 'text-gold-dark dark:text-gold-light', 'text-gold-dark dark:text-gold-light'];
 
 export default function Insights({ data, showContact }) {
-  const linkClass = 'inline-flex items-center gap-2 self-start font-semibold text-blue-600';
+  const linkClass = 'inline-flex items-center gap-2 self-start font-semibold text-gold-dark dark:text-gold-light';
   return (
     <Section id="insights" data={data} className="bg-slate-100/30 dark:bg-navy-light/20">
       <div className="grid gap-8 md:grid-cols-2">

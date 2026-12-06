@@ -8,9 +8,9 @@ export default function Recommendations({ data, linkedin }) {
         <div className="grid gap-8 md:grid-cols-2">
           {data.items.map((r, i) => (
             <Reveal key={`${r.name}-${i}`} delay={i * 80} className="card flex flex-col p-8">
-              <Quote size={28} className="mb-4 text-blue-600" />
+              <Quote size={28} className="mb-4 text-gold-dark dark:text-gold-light" />
               <blockquote className="mb-6 flex-grow leading-relaxed text-slate-700 dark:text-slate-200">“{r.quote}”</blockquote>
-              <div className="heading font-semibold">{r.name}</div><div className="text-sm text-blue-600">{r.title}</div>
+              <div className="heading font-semibold">{r.name}</div><div className="text-sm text-gold-dark dark:text-gold-light">{r.title}</div>
             </Reveal>
           ))}
         </div>

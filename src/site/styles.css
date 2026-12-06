@@ -10,22 +10,22 @@
 
 @layer base {
   html { scroll-behavior: smooth; }
-  body { @apply bg-slate-50 text-slate-900 antialiased dark:bg-navy; line-height: 1.6; }
+  body { @apply bg-platinum text-slate-900 antialiased dark:bg-navy; line-height: 1.6; }
   h1, h2, h3 { @apply font-serif; letter-spacing: -0.01em; }
-  :focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
+  :focus-visible { outline: 2px solid #B08D57; outline-offset: 2px; }
   section[id] { scroll-margin-top: 4rem; }
 }
 @layer components {
-  .gradient-text { @apply bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent; }
+  .gradient-text { @apply text-gold-dark dark:text-gold-light; }
   .card { @apply rounded-2xl border border-slate-200/50 bg-white/80 backdrop-blur-md transition-colors duration-300 dark:border-white/10 dark:bg-navy-light/70; }
   .soft { @apply rounded-lg border border-slate-200/50 bg-slate-100/50 dark:border-white/10 dark:bg-white/5; }
   .muted { @apply text-slate-500 dark:text-slate-400; }
   .body-text { @apply text-slate-600 dark:text-slate-300; }
   .heading { @apply text-slate-900 dark:text-white; }
-  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-8 py-3 font-semibold text-white shadow-lg shadow-indigo-900/30 transition hover:scale-105 hover:from-blue-700 hover:to-fuchsia-700 disabled:opacity-50; }
-  .nav-link { @apply font-medium text-slate-600 transition-colors hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400; }
-  .pill { @apply rounded-full border border-blue-600/30 bg-blue-600/20 px-3 py-1 text-xs text-blue-700 dark:text-blue-300; }
-  .field { @apply w-full rounded-lg border border-slate-200 bg-slate-100 px-4 py-3 text-slate-900 focus:border-blue-500 dark:border-white/10 dark:bg-navy dark:text-white; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-sm bg-navy px-8 py-3 font-semibold tracking-wide text-white transition hover:bg-navy-light disabled:opacity-50 dark:bg-gold-light dark:text-navy dark:hover:bg-gold; }
+  .nav-link { @apply font-medium text-slate-600 transition-colors hover:text-gold-dark dark:text-slate-300 dark:hover:text-gold-light; }
+  .pill { @apply rounded-full border border-gold/30 bg-gold/20 px-3 py-1 text-xs text-gold-dark dark:text-gold-light; }
+  .field { @apply w-full rounded-lg border border-slate-200 bg-slate-100 px-4 py-3 text-slate-900 focus:border-gold dark:border-white/10 dark:bg-navy dark:text-white; }
 }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease-out, transform .6s ease-out; }
 .reveal.shown { opacity: 1; transform: none; }

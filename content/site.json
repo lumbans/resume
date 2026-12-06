@@ -809,17 +809,10 @@
     "educationTitle": "Education",
     "education": [
       {
-        "degree": "Master of Business Administration",
-        "institution": "University of the People",
-        "period": "2025 - Present",
-        "status": "Current Studies",
-        "description": "MBA program focused on strategic management and technology leadership."
-      },
-      {
-        "degree": "Master of Computer Science",
+        "degree": "Master of Science",
         "institution": "Binus University",
-        "period": "2025 - Present",
-        "status": "Current Studies",
+        "period": "2025 - 2026",
+        "status": "Completed",
         "description": "Advanced computer science program focusing on modern software engineering and technology leadership."
       },
       {

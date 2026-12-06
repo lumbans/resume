@@ -19,7 +19,7 @@ export default function App({ content: c }) {
   const nav = [about, ...ORDER.filter((id) => visible[id] && c[id].showInNav).map(entry)];
   const links = [about, ...ORDER.filter((id) => visible[id] && id !== 'metrics').map(entry)];
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-fuchsia-50 dark:from-navy dark:via-[#0d1f3a] dark:to-navy">
+    <div className="min-h-screen bg-platinum dark:bg-navy">
       <Header profile={c.profile} nav={nav} />
       <main>
         <Hero data={c.hero} profile={c.profile} visible={visible} />

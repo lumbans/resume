@@ -6,12 +6,12 @@ import { Reveal, Section } from '../ui.jsx';
 const SCORE = { Expert: 3, Advanced: 2, Proficient: 1 };
 const WIDTH = { Expert: 'w-full', Advanced: 'w-2/3', Proficient: 'w-1/3' };
 const PALETTE = {
-  blue: ['bg-blue-600/10 border-blue-500/30', 'text-blue-600', 'bg-blue-500'],
-  indigo: ['bg-indigo-600/10 border-indigo-500/30', 'text-indigo-600', 'bg-indigo-500'],
-  violet: ['bg-violet-600/10 border-violet-500/30', 'text-violet-600', 'bg-violet-500'],
-  cyan: ['bg-cyan-600/10 border-cyan-500/30', 'text-cyan-700', 'bg-cyan-500'],
+  blue: ['bg-gold/10 border-gold/30', 'text-gold-dark dark:text-gold-light', 'bg-gold'],
+  indigo: ['bg-gold/10 border-gold/30', 'text-gold-dark dark:text-gold-light', 'bg-gold'],
+  violet: ['bg-gold/10 border-gold/30', 'text-gold-dark dark:text-gold-light', 'bg-gold'],
+  cyan: ['bg-gold/10 border-gold/30', 'text-gold-dark dark:text-gold-light', 'bg-gold'],
   teal: ['bg-teal-600/10 border-teal-500/30', 'text-teal-700', 'bg-teal-500'],
-  sky: ['bg-sky-600/10 border-sky-500/30', 'text-sky-700', 'bg-sky-500'],
+  sky: ['bg-gold/10 border-gold/30', 'text-gold-dark dark:text-gold-light', 'bg-gold'],
 };
 
 function Radar({ categories }) {
@@ -23,12 +23,12 @@ function Radar({ categories }) {
   const R = 120;
   return (
     <svg viewBox="0 0 500 340" role="img" aria-label={`Capability map: ${categories.map((c, i) => `${c.shortName} ${scores[i]} of 3`).join(', ')}`} className="mx-auto w-full max-w-xl">
-      <defs><linearGradient id="radar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#2563eb" /><stop offset=".55" stopColor="#7c3aed" /><stop offset="1" stopColor="#d946ef" /></linearGradient></defs>
+      <defs><linearGradient id="radar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#C5A66A" /><stop offset=".55" stopColor="#B08D57" /><stop offset="1" stopColor="#8A6A35" /></linearGradient></defs>
       <g fill="none" className="stroke-slate-300 dark:stroke-white/15">
         {[1, 2, 3].map((k) => <polygon key={k} points={ring((R * k) / 3)} />)}
         {categories.map((_, i) => { const [x, y] = point(i, R); return <line key={i} x1="250" y1="170" x2={x} y2={y} />; })}
       </g>
-      <polygon points={ring((i) => (R * scores[i]) / 3)} fill="url(#radar)" fillOpacity=".45" stroke="#6366f1" strokeWidth="2" />
+      <polygon points={ring((i) => (R * scores[i]) / 3)} fill="url(#radar)" fillOpacity=".45" stroke="#B08D57" strokeWidth="2" />
       {categories.map((c, i) => {
         const [x, y] = point(i, R + 18);
         return <text key={i} x={x} y={y + 4} fontSize="14" textAnchor={Math.abs(x - 250) < 5 ? 'middle' : x > 250 ? 'start' : 'end'} className="fill-slate-700 dark:fill-slate-300">{c.shortName}<title>{`${scores[i]} / 3`}</title></text>;
@@ -50,7 +50,7 @@ export default function Skills({ data }) {
           <ul className="space-y-2">
             {TIERS.map((t) => (
               <li key={t} className="flex items-start gap-3 text-sm">
-                <span className="mt-1.5 h-2 w-2 flex-shrink-0 rounded-full bg-gradient-to-r from-blue-600 to-violet-600" />
+                <span className="mt-1.5 h-2 w-2 flex-shrink-0 rounded-full bg-gradient-to-r from-gold-light to-gold-dark" />
                 <span><span className="heading font-semibold">{t}</span><span className="muted"> — {data.tiers[t.toLowerCase()]}</span></span>
               </li>
             ))}
