@@ -509,6 +509,50 @@
     ],
     "footnote": "Additional case studies available on request during conversations."
   },
+  "research": {
+    "visible": true,
+    "navLabel": "Research",
+    "title": "Research &",
+    "highlight": "Publications",
+    "subtitle": "Applied research and independent initiatives in Zero Trust, cyber risk, and security intelligence for regulated banking.",
+    "showInNav": true,
+    "linkLabel": "Read more",
+    "items": [
+      {
+        "title": "Risk Exposure and Zero Trust Maturity Assessment Using ISO/IEC 27005, CISA ZTMM, and PPTG: A Case Study of a Hybrid-Infrastructure Bank in Indonesia",
+        "type": "Journal Article",
+        "venue": "International Journal of Safety and Security Engineering (IJSSE)",
+        "year": "2026",
+        "authors": "Lumban Sopian, Nilo Legowo",
+        "icon": "FileText",
+        "abstract": "A qualitative case study of an Indonesian hybrid-infrastructure bank that combines an ISO/IEC 27005:2022 risk assessment with a CISA Zero Trust Maturity Model v2.0 assessment, benchmarked against NIST SP 800-207. Overall maturity averaged 2.77 of 4, and the findings show that readiness gaps are uneven and that aggregate scores can hide item-level weaknesses.",
+        "keywords": [
+          "Zero Trust Architecture",
+          "CISA ZTMM",
+          "ISO/IEC 27005",
+          "Banking Cybersecurity",
+          "Risk Assessment"
+        ],
+        "url": "https://doi.org/10.18280/ijsse.160909"
+      },
+      {
+        "title": "CYPINT — Cybersecurity Intelligence Platform",
+        "type": "Initiative",
+        "venue": "cypint.org",
+        "year": "",
+        "authors": "",
+        "icon": "Globe",
+        "abstract": "A platform that turns raw cybersecurity information into intelligence, structured learning, and better security decisions — spanning threat, vulnerability (CVE, EPSS, KEV), data-breach, and ransomware intelligence, with AI-assisted analysis and executive briefs.",
+        "keywords": [
+          "Threat Intelligence",
+          "Vulnerability Intelligence",
+          "AI Analysis",
+          "Executive Brief"
+        ],
+        "url": "https://www.cypint.org/"
+      }
+    ]
+  },
   "skills": {
     "visible": true,
     "navLabel": "Skills",

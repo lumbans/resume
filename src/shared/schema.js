@@ -52,6 +52,11 @@ export const SCHEMA = [
       list('outcomes', 'Hasil', 'label', stat), area('lessons', 'Pelajaran')]),
     opt('footnote', 'Catatan kaki'),
   )),
+  group('research', 'Riset & Publikasi', section(
+    text('linkLabel', 'Teks tautan'),
+    list('items', 'Karya', 'title', [text('title', 'Judul'), text('type', 'Jenis', ), text('venue', 'Penerbit / platform'), opt('year', 'Tahun'), opt('authors', 'Penulis'), icon(),
+      area('abstract', 'Ringkasan'), tags('keywords', 'Kata kunci'), link('url', 'Tautan', { optional: true })]),
+  )),
   group('skills', 'Keahlian', section(
     text('mapTitle', 'Judul peta kemampuan'), area('mapText', 'Teks peta kemampuan'),
     group('tiers', 'Definisi tingkat', [text('expert', 'Expert'), text('advanced', 'Advanced'), text('proficient', 'Proficient')]),
