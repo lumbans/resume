@@ -20,7 +20,7 @@ export default function Contact({ data, profile }) {
       form.reset(); setStatus('success');
     } catch { setStatus('error'); }
   }
-  const row = (I, href, label) => <div className="flex items-center gap-4"><I size={22} className="flex-shrink-0 text-blue-600" /><ExtLink href={href} className="break-all text-blue-600 hover:underline">{label}</ExtLink></div>;
+  const row = (I, href, label) => <div className="flex items-center gap-4"><I size={22} className="flex-shrink-0 text-gold-dark dark:text-gold-light" /><ExtLink href={href} className="break-all text-gold-dark dark:text-gold-light hover:underline">{label}</ExtLink></div>;
   const box = 'rounded-2xl border border-slate-200 bg-white p-8 dark:border-white/10 dark:bg-navy-light';
   return (
     <Section id="contact" data={data} className="bg-slate-100 dark:bg-navy">
@@ -46,9 +46,9 @@ export default function Contact({ data, profile }) {
             {row(Mail, `mailto:${profile.email}`, profile.email)}
             {profile.linkedin && row(Linkedin, profile.linkedin, bare(profile.linkedin))}
             {profile.github && row(Github, profile.github, bare(profile.github))}
-            <div className="flex items-center gap-4"><MapPin size={22} className="text-blue-600" /><span className="muted">{profile.location}</span></div>
+            <div className="flex items-center gap-4"><MapPin size={22} className="text-gold-dark dark:text-gold-light" /><span className="muted">{profile.location}</span></div>
           </div>
-          {data.responseText && <div className="rounded-2xl border border-blue-500/30 bg-blue-600/10 p-6"><div className="heading mb-3 flex items-center gap-3 font-medium"><Clock size={20} className="text-blue-600" />{data.responseTitle}</div><p className="muted text-sm">{data.responseText}</p></div>}
+          {data.responseText && <div className="rounded-2xl border border-gold/30 bg-gold/10 p-6"><div className="heading mb-3 flex items-center gap-3 font-medium"><Clock size={20} className="text-gold-dark dark:text-gold-light" />{data.responseTitle}</div><p className="muted text-sm">{data.responseText}</p></div>}
         </Reveal>
       </div>
     </Section>

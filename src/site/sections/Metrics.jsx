@@ -46,7 +46,7 @@ export default function Metrics({ data }) {
       <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
         {data.items.map((m, i) => (
           <Reveal key={i} delay={i * 60} className="card p-4 text-center sm:p-6">
-            <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-blue-600/10 text-blue-600"><Icon name={m.icon} size={22} /></div>
+            <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gold/10 text-gold-dark dark:text-gold-light"><Icon name={m.icon} size={22} /></div>
             <div className="gradient-text mb-2 text-3xl font-bold lg:text-4xl"><Counter {...m} /></div>
             <div className="heading font-semibold">{m.label}</div>
             <div className="muted mt-1 text-sm">{m.sublabel}</div>
@@ -54,8 +54,8 @@ export default function Metrics({ data }) {
         ))}
       </div>
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
-        <Bars chart={data.outcomes} gradient="from-blue-600 via-violet-600 to-fuchsia-500" format={(i) => `${i.value}%`} />
-        <Bars chart={data.scale} gradient="from-sky-500 to-indigo-500" format={(i) => i.display} />
+        <Bars chart={data.outcomes} gradient="from-gold-light via-gold to-gold-dark" format={(i) => `${i.value}%`} />
+        <Bars chart={data.scale} gradient="from-gold-light to-gold-dark" format={(i) => i.display} />
       </div>
       <p className="muted mx-auto mt-10 max-w-2xl text-center text-sm">{data.footnote}</p>
     </Section>

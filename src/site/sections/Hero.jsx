@@ -3,9 +3,9 @@ import Icon from '../../shared/Icon.jsx';
 import { Rich, scrollToId, useAsset } from '../ui.jsx';
 
 const BADGES = [
-  ['-top-4 -left-4', 'text-violet-600'],
-  ['-bottom-4 -right-2 sm:-right-4', 'text-cyan-600'],
-  ['top-1/2 -right-2 sm:-right-8', 'text-indigo-600'],
+  ['-top-4 -left-4', 'text-gold-dark dark:text-gold-light'],
+  ['-bottom-4 -right-2 sm:-right-4', 'text-gold-dark dark:text-gold-light'],
+  ['top-1/2 -right-2 sm:-right-8', 'text-gold-dark dark:text-gold-light'],
 ];
 
 export default function Hero({ data, profile, visible }) {
@@ -28,13 +28,13 @@ export default function Hero({ data, profile, visible }) {
             </div>
             <div className="flex flex-col gap-4 sm:flex-row">
               {visible.contact && <button type="button" className="btn-primary" onClick={() => scrollToId('contact')}>{data.primaryButton}</button>}
-              {visible.experience && <button type="button" className="rounded-lg border-2 border-blue-400 px-8 py-3 font-semibold text-blue-700 transition hover:bg-blue-600 hover:text-white dark:text-blue-300" onClick={() => scrollToId('experience')}>{data.secondaryButton}</button>}
+              {visible.experience && <button type="button" className="rounded-lg border-2 border-gold px-8 py-3 font-semibold text-gold-dark dark:text-gold-light transition hover:bg-gold hover:text-white" onClick={() => scrollToId('experience')}>{data.secondaryButton}</button>}
               {cv && <a href={cv} download className="rounded-lg border-2 border-slate-300 px-8 py-3 text-center font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-white/20 dark:text-slate-200 dark:hover:bg-white/10">{data.cvButton}</a>}
             </div>
           </div>
           <div className="relative">
             <div className="relative mx-auto h-72 w-72 sm:h-80 sm:w-80 lg:h-96 lg:w-96">
-              <div className="absolute inset-0 rounded-full bg-gradient-to-r from-blue-500 via-indigo-500 to-violet-600 opacity-40 blur-lg" />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-r from-gold-light via-gold to-gold-dark opacity-40 blur-lg" />
               <img src={asset(profile.photo)} alt={name} width="384" height="384" fetchpriority="high" className="relative h-full w-full rounded-full border-4 border-white object-cover object-top shadow-2xl dark:border-navy-light" />
             </div>
             {data.badges.slice(0, 3).map((b, i) => (

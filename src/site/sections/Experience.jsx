@@ -8,13 +8,13 @@ function Role({ role, index }) {
   const id = `experience-detail-${index}`;
   return (
     <Reveal className="relative pb-12 pl-14 last:pb-0 sm:pl-20">
-      <div className="absolute left-5 top-0 z-10 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border-2 border-blue-500 bg-white text-blue-600 shadow-md dark:bg-navy-light sm:left-7"><Icon name={role.icon} size={20} /></div>
+      <div className="absolute left-5 top-0 z-10 flex h-10 w-10 -translate-x-1/2 items-center justify-center rounded-full border-2 border-gold bg-white text-gold-dark dark:text-gold-light shadow-md dark:bg-navy-light sm:left-7"><Icon name={role.icon} size={20} /></div>
       <div className="pill mb-3 inline-flex items-center gap-1.5 font-semibold"><Calendar size={13} />{role.period}</div>
       <div className="card p-6 lg:p-8">
         <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls={id} className="group w-full text-left">
           <h3 className="heading text-xl font-bold">{role.title}</h3>
           <span className="mt-1 flex items-center justify-between gap-3">
-            <span className="font-semibold text-blue-600 group-hover:underline">{role.company}</span>
+            <span className="font-semibold text-gold-dark dark:text-gold-light group-hover:underline">{role.company}</span>
             <span className="muted flex flex-shrink-0 items-center gap-1.5 text-xs font-medium"><span className="hidden sm:inline">{open ? 'Hide details' : 'View details'}</span><Chevron open={open} /></span>
           </span>
         </button>
@@ -36,10 +36,10 @@ export default function Experience({ data, showContact }) {
   return (
     <Section id="experience" data={data} className="bg-slate-100/50 dark:bg-navy-light/20">
       <div className="relative mx-auto max-w-5xl">
-        <div aria-hidden="true" className="absolute bottom-1 left-5 top-1 w-0.5 -translate-x-1/2 bg-gradient-to-b from-blue-500 via-indigo-500 to-violet-500 opacity-60 sm:left-7" />
+        <div aria-hidden="true" className="absolute bottom-1 left-5 top-1 w-0.5 -translate-x-1/2 bg-gradient-to-b from-gold-light via-gold to-gold-dark opacity-60 sm:left-7" />
         {data.items.map((r, i) => <Role key={`${r.company}-${i}`} role={r} index={i} />)}
       </div>
-      <Reveal className="mx-auto mt-16 max-w-3xl rounded-2xl border border-indigo-500/30 bg-gradient-to-r from-blue-600/20 via-indigo-600/20 to-violet-600/20 p-8 text-center">
+      <Reveal className="mx-auto mt-16 max-w-3xl rounded-2xl border border-gold/30 bg-gradient-to-r from-gold-light/20 via-gold/20 to-gold-dark/20 p-8 text-center">
         <h3 className="heading mb-4 text-2xl font-bold">{data.cta.title}</h3>
         <p className="body-text mb-6">{data.cta.text}</p>
         {showContact && <button type="button" className="btn-primary" onClick={() => scrollToId('contact')}>{data.cta.button}</button>}

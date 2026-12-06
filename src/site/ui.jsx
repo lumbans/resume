@@ -57,7 +57,7 @@ export function Section({ id, data, className, children }) {
 
 // **teks** menjadi sorotan; tidak ada HTML mentah yang dirender.
 export function Rich({ text }) {
-  return text.split(/\*\*(.+?)\*\*/g).map((part, i) => (i % 2 ? <span key={i} className="font-semibold text-blue-600 dark:text-blue-400">{part}</span> : part));
+  return text.split(/\*\*(.+?)\*\*/g).map((part, i) => (i % 2 ? <span key={i} className="font-semibold text-gold-dark dark:text-gold-light">{part}</span> : part));
 }
 
 export function Bullets({ items }) {
@@ -65,7 +65,7 @@ export function Bullets({ items }) {
     <ul className="space-y-3">
       {items.map((t, i) => (
         <li key={i} className="flex items-start gap-3">
-          <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-blue-400" />
+          <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-gold" />
           <span className="body-text text-sm leading-relaxed">{t}</span>
         </li>
       ))}
