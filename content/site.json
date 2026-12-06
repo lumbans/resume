@@ -30,12 +30,11 @@
   },
   "hero": {
     "navLabel": "About",
-    "headline": "Strategic IT Executive | Division Head | DevOps & Cloud Architecture Leader",
+    "headline": "Technology & Cybersecurity Executive | CISO | Enterprise Cloud & Digital Transformation",
     "background": "images/hero-background.jpg",
     "paragraphs": [
-      "Technology & security executive with **18+ years** building and securing mission-critical platforms in regulated banking and fintech. I lead at the intersection of cybersecurity, cloud, and platform engineering — translating regulatory and resilience mandates into measurable business outcomes.",
-      "Currently serving as **Division Head** at PT Bank Multiarta Sentosa Tbk, responsible for enterprise security strategy, technology governance, regulatory compliance, and digital transformation programs.",
-      "Proven track record leading engineering organizations of up to **70+ professionals** and managing technology budgets of up to **USD 10M+**, while delivering 40% reduction in security incidents, 30% cloud cost optimization, 50% MTTR improvement, and sustained 99.95%+ service availability."
+      "Technology & cybersecurity executive with **18+ years** securing and scaling mission-critical platforms in regulated banking and fintech. Currently **Division Head** at PT Bank Multiarta Sentosa Tbk, owning enterprise security strategy, technology governance, regulatory compliance, and digital transformation.",
+      "Led engineering organizations of up to **70+ professionals** and technology budgets of up to **USD 10M+**, delivering a 40% reduction in security incidents, 30% cloud cost optimization, 50% MTTR improvement, and sustained 99.95%+ service availability."
     ],
     "primaryButton": "Get In Touch",
     "secondaryButton": "View Experience",
