@@ -22,8 +22,19 @@ module.exports = {
 			},
 			colors: {
 				navy: {
-					DEFAULT: '#0A192F',
-					light: '#112240',
+					DEFAULT: '#101C2C',
+					light: '#17283C',
+				},
+				platinum: {
+					DEFAULT: '#E9EAEC',
+					light: '#F4F5F6',
+					dark: '#C9CCD1',
+				},
+				link: '#5B9BD5',
+				gold: {
+					DEFAULT: '#B08D57',
+					dark: '#8A6A35',
+					light: '#C5A66A',
 				},
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',

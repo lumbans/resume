@@ -76,10 +76,10 @@ const ChartCard: React.FC<{ title: string; subtitle: string; children: React.Rea
     initial={{ opacity: 0, y: 24 }}
     animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
     transition={{ duration: 0.5, delay, ease: 'easeOut' }}
-    className="bg-white/80 dark:bg-navy-light/70 backdrop-blur-md rounded-2xl p-6 border border-slate-200/50 dark:border-white/10"
+    className="bg-white dark:bg-navy-light rounded-md p-6 border border-platinum-dark dark:border-[#304155]"
   >
     <h3 className="text-lg font-bold text-slate-900 dark:text-white">{title}</h3>
-    <p className="text-sm text-slate-500 dark:text-slate-400 mb-4">{subtitle}</p>
+    <p className="text-sm text-slate-500 dark:text-[#AAB7C5] mb-4">{subtitle}</p>
     {children}
   </motion.div>
 );
@@ -91,7 +91,7 @@ const Metrics: React.FC = () => {
 
   const axisColor = isDark ? '#94a3b8' : '#475569';
   const tooltipStyle = {
-    background: isDark ? '#0A192F' : '#ffffff',
+    background: isDark ? '#101C2C' : '#ffffff',
     border: `1px solid ${isDark ? 'rgba(255,255,255,0.12)' : 'rgba(15,23,42,0.1)'}`,
     borderRadius: 8,
     color: isDark ? '#e2e8f0' : '#0f172a',
@@ -101,7 +101,7 @@ const Metrics: React.FC = () => {
   return (
     <section
       id="metrics"
-      className="py-20 bg-slate-100/50 dark:bg-navy-light/20 border-y border-slate-200/50 dark:border-white/10"
+      className="py-20 bg-slate-100/50 dark:bg-navy-light/20 border-y border-platinum-dark dark:border-[#304155]"
     >
       <div className="container mx-auto px-6">
         <motion.div
@@ -113,11 +113,11 @@ const Metrics: React.FC = () => {
         >
           <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-6">
             Executive Impact{' '}
-            <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">
+            <span className="text-gold-dark dark:text-gold-light">
               at a Glance
             </span>
           </h2>
-          <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+          <p className="text-xl text-slate-600 dark:text-[#AAB7C5] max-w-3xl mx-auto">
             A snapshot of measurable outcomes delivered across 18+ years of
             technology, security, and platform leadership.
           </p>
@@ -130,16 +130,16 @@ const Metrics: React.FC = () => {
               initial={{ opacity: 0, y: 24 }}
               animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
               transition={{ duration: 0.5, delay: index * 0.06, ease: 'easeOut' }}
-              className="group bg-white/80 dark:bg-navy-light/70 backdrop-blur-md rounded-2xl p-6 border border-slate-200/50 dark:border-white/10 hover:border-blue-500/30 hover:shadow-lg hover:shadow-slate-300/40 dark:hover:shadow-black/30 transition-all duration-300 text-center"
+              className="group bg-white dark:bg-navy-light rounded-md p-6 border border-platinum-dark dark:border-[#304155] hover:border-gold/30 transition-all duration-300 text-center"
             >
-              <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-blue-600/10 text-blue-600 mb-4 group-hover:scale-110 transition-transform">
+              <div className="inline-flex items-center justify-center w-12 h-12 rounded-md bg-gold/10 text-gold-dark dark:text-gold-light mb-4 group-hover:scale-110 transition-transform">
                 {metric.icon}
               </div>
-              <div className="text-3xl lg:text-4xl font-bold mb-2 bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">
+              <div className="text-3xl lg:text-4xl font-bold mb-2 text-gold-dark dark:text-gold-light">
                 <CountUp to={metric.to} prefix={metric.prefix} suffix={metric.suffix} decimals={metric.decimals} />
               </div>
               <div className="text-slate-900 dark:text-white font-semibold">{metric.label}</div>
-              <div className="text-sm text-slate-500 dark:text-slate-400 mt-1">{metric.sublabel}</div>
+              <div className="text-sm text-slate-500 dark:text-[#AAB7C5] mt-1">{metric.sublabel}</div>
             </motion.div>
           ))}
         </div>
@@ -156,9 +156,8 @@ const Metrics: React.FC = () => {
               <BarChart data={outcomeData} layout="vertical" margin={{ left: 8, right: 36, top: 4, bottom: 4 }}>
                 <defs>
                   <linearGradient id="outcomeGrad" x1="0" y1="0" x2="1" y2="0">
-                    <stop offset="0%" stopColor="#2563eb" />
-                    <stop offset="55%" stopColor="#7c3aed" />
-                    <stop offset="100%" stopColor="#d946ef" />
+                    <stop offset="0%" stopColor="#B08D57" />
+<stop offset="100%" stopColor="#B08D57" />
                   </linearGradient>
                 </defs>
                 <XAxis type="number" hide domain={[0, 60]} />
@@ -197,8 +196,8 @@ const Metrics: React.FC = () => {
               <BarChart data={scaleData} layout="vertical" margin={{ left: 8, right: 70, top: 4, bottom: 4 }}>
                 <defs>
                   <linearGradient id="scaleGrad" x1="0" y1="0" x2="1" y2="0">
-                    <stop offset="0%" stopColor="#0ea5e9" />
-                    <stop offset="100%" stopColor="#6366f1" />
+                    <stop offset="0%" stopColor="#2C4A73" />
+<stop offset="100%" stopColor="#2C4A73" />
                   </linearGradient>
                 </defs>
                 <XAxis type="number" hide domain={[0, 55]} />
@@ -231,7 +230,7 @@ const Metrics: React.FC = () => {
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : { opacity: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
-          className="text-center text-sm text-slate-500 dark:text-slate-400 mt-10 max-w-2xl mx-auto"
+          className="text-center text-sm text-slate-500 dark:text-[#AAB7C5] mt-10 max-w-2xl mx-auto"
         >
           Team and budget figures reflect peak career scope; outcome metrics reflect
           results delivered in specific roles. Detailed in the experience and projects below.

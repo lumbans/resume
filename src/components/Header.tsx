@@ -19,7 +19,7 @@ const ThemeToggle: React.FC<{ className?: string }> = ({ className = '' }) => {
       onClick={toggleTheme}
       aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
       title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
-      className={`text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors ${className}`}
+      className={`text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors ${className}`}
     >
       {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
     </button>
@@ -58,7 +58,7 @@ const Header: React.FC = () => {
         <div className="flex justify-between items-center">
           {/* Logo/Name */}
           <div className="text-2xl font-bold text-slate-900 dark:text-white">
-            <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">Lumban</span> Sopian
+            <span className="text-gold-dark dark:text-gold-light">Lumban</span> Sopian
           </div>
 
           {/* Desktop Navigation */}
@@ -67,7 +67,7 @@ const Header: React.FC = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors duration-200 font-medium"
+                className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors duration-200 font-medium"
               >
                 {item.label}
               </button>
@@ -78,7 +78,7 @@ const Header: React.FC = () => {
           <div className="hidden lg:flex items-center space-x-4">
             <a
               href="mailto:lumban.sopian@msn.com"
-              className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+              className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
             >
               <Mail size={20} />
             </a>
@@ -86,7 +86,7 @@ const Header: React.FC = () => {
               href="https://www.linkedin.com/in/lumbans"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+              className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
             >
               <Linkedin size={20} />
             </a>
@@ -94,7 +94,7 @@ const Header: React.FC = () => {
               href="https://github.com/lumbans"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+              className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
             >
               <Github size={20} />
             </a>
@@ -116,23 +116,23 @@ const Header: React.FC = () => {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <nav className="md:hidden mt-4 py-4 border-t border-slate-200 dark:border-white/10">
+          <nav className="md:hidden mt-4 py-4 border-t border-slate-200 dark:border-[#304155]">
             <div className="flex flex-col space-y-4">
               {navItems.map((item) => (
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="text-left text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors duration-200 font-medium"
+                  className="text-left text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors duration-200 font-medium"
                 >
                   {item.label}
                 </button>
               ))}
 
               {/* Mobile Contact Links */}
-              <div className="flex space-x-4 pt-4 border-t border-slate-200 dark:border-white/10">
+              <div className="flex space-x-4 pt-4 border-t border-slate-200 dark:border-[#304155]">
                 <a
                   href="mailto:lumban.sopian@msn.com"
-                  className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+                  className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
                 >
                   <Mail size={20} />
                 </a>
@@ -140,7 +140,7 @@ const Header: React.FC = () => {
                   href="https://www.linkedin.com/in/lumbans"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+                  className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
                 >
                   <Linkedin size={20} />
                 </a>
@@ -148,13 +148,13 @@ const Header: React.FC = () => {
                   href="https://github.com/lumbans"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+                  className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
                 >
                   <Github size={20} />
                 </a>
                 <a
                   href="tel:+6282122428287"
-                  className="text-slate-600 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400 transition-colors"
+                  className="text-slate-600 hover:text-gold-dark dark:text-[#AAB7C5] dark:hover:text-gold-light transition-colors"
                 >
                   <Phone size={20} />
                 </a>

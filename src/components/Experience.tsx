@@ -43,7 +43,7 @@ const experienceData: ExperienceItem[] = [
     ],
     technologies: ["DevSecOps", "Zero Trust Architecture", "AWS Transit Gateway", "PCI DSS", "Enterprise Security"],
     metrics: [
-      { icon: <DollarSign className="text-blue-600" size={20} />, value: "$5M+", label: "Annual Security Budget" },
+      { icon: <DollarSign className="text-gold-dark dark:text-gold-light" size={20} />, value: "$5M+", label: "Annual Security Budget" },
       { icon: <TrendingUp className="text-green-600" size={20} />, value: "40%", label: "Security Incidents Reduction" },
       { icon: <Shield className="text-green-600" size={20} />, value: "99.95%", label: "System Availability" }
     ]
@@ -61,9 +61,9 @@ const experienceData: ExperienceItem[] = [
     ],
     technologies: ["AWS CDK", "C#", "Infrastructure as Code", "DevSecOps", "SOC 2 Compliance"],
     metrics: [
-      { icon: <Users className="text-blue-600" size={20} />, value: "1M+", label: "Daily Active Users" },
+      { icon: <Users className="text-gold-dark dark:text-gold-light" size={20} />, value: "1M+", label: "Daily Active Users" },
       { icon: <TrendingUp className="text-green-600" size={20} />, value: "30%", label: "Cost Reduction" },
-      { icon: <DollarSign className="text-blue-600" size={20} />, value: "4h→30m", label: "Provisioning Time" }
+      { icon: <DollarSign className="text-gold-dark dark:text-gold-light" size={20} />, value: "4h→30m", label: "Provisioning Time" }
     ]
   },
   {
@@ -78,9 +78,9 @@ const experienceData: ExperienceItem[] = [
     ],
     technologies: ["InfoSec", "Trend Micro DLP & Endpoint Protection", "VMware", "SolarWinds", "GCP", "GKE", "Cloudflare"],
     metrics: [
-      { icon: <Users className="text-blue-600" size={20} />, value: "2M+", label: "Daily Active Users" },
+      { icon: <Users className="text-gold-dark dark:text-gold-light" size={20} />, value: "2M+", label: "Daily Active Users" },
       { icon: <TrendingUp className="text-green-600" size={20} />, value: "30%", label: "Incident Reduction" },
-      { icon: <DollarSign className="text-blue-600" size={20} />, value: "<1h", label: "Recovery Time" }
+      { icon: <DollarSign className="text-gold-dark dark:text-gold-light" size={20} />, value: "<1h", label: "Recovery Time" }
     ]
   },
   {
@@ -96,9 +96,9 @@ const experienceData: ExperienceItem[] = [
     ],
     technologies: ["GitLab CI", "Kubernetes", "AWS EKS", "Helm Charts", "SRE", "Automation Engineering"],
     metrics: [
-      { icon: <Users className="text-blue-600" size={20} />, value: "70+", label: "Team Members" },
-      { icon: <DollarSign className="text-blue-600" size={20} />, value: "$10M+", label: "Annual Budget" },
-      { icon: <TrendingUp className="text-blue-600" size={20} />, value: "50M+", label: "Users Served" }
+      { icon: <Users className="text-gold-dark dark:text-gold-light" size={20} />, value: "70+", label: "Team Members" },
+      { icon: <DollarSign className="text-gold-dark dark:text-gold-light" size={20} />, value: "$10M+", label: "Annual Budget" },
+      { icon: <TrendingUp className="text-gold-dark dark:text-gold-light" size={20} />, value: "50M+", label: "Users Served" }
     ]
   }
 ];
@@ -119,20 +119,20 @@ const ExperienceCard: React.FC<{
       className="relative pl-14 sm:pl-20 pb-12 last:pb-0"
     >
       {/* Node */}
-      <div className="absolute left-5 sm:left-7 -translate-x-1/2 top-0 w-10 h-10 rounded-full bg-white dark:bg-navy-light border-2 border-blue-500 flex items-center justify-center text-blue-600 shadow-md shadow-slate-300/50 dark:shadow-black/30 z-10">
+      <div className="absolute left-5 sm:left-7 -translate-x-1/2 top-0 w-10 h-10 rounded-full bg-white dark:bg-navy-light border-2 border-gold flex items-center justify-center text-gold-dark dark:text-gold-light z-10">
         {experience.icon}
       </div>
 
       {/* Period badge */}
       {experience.period && (
-        <div className="inline-flex items-center text-xs font-semibold px-3 py-1 rounded-full bg-blue-600/10 text-blue-600 border border-blue-600/20 mb-3">
+        <div className="inline-flex items-center text-xs font-semibold px-3 py-1 rounded-sm bg-gold/10 text-gold-dark dark:text-gold-light border border-gold/20 mb-3">
           <Calendar size={13} className="mr-1.5" />
           {experience.period}
         </div>
       )}
 
       {/* Card */}
-      <div className="bg-white/80 dark:bg-navy-light/70 backdrop-blur-md rounded-2xl p-6 lg:p-8 border border-slate-200/50 dark:border-white/10 hover:border-blue-500/30 transition-all duration-300">
+      <div className="bg-white dark:bg-navy-light rounded-md p-6 lg:p-8 border border-platinum-dark dark:border-[#304155] hover:border-gold/30 transition-all duration-300">
         {/* Clickable header: Title + Company */}
         <button
           type="button"
@@ -145,10 +145,10 @@ const ExperienceCard: React.FC<{
             {experience.title}
           </h3>
           <div className="flex items-center justify-between gap-3 mt-1">
-            <span className="text-blue-600 font-semibold group-hover:underline underline-offset-4 decoration-blue-400">
+            <span className="text-gold-dark dark:text-gold-light font-semibold group-hover:underline underline-offset-4 decoration-gold">
               {experience.company}
             </span>
-            <span className="flex items-center gap-1.5 flex-shrink-0 text-xs font-medium text-slate-500 dark:text-slate-400 group-hover:text-blue-600 transition-colors">
+            <span className="flex items-center gap-1.5 flex-shrink-0 text-xs font-medium text-slate-500 dark:text-[#AAB7C5] group-hover:text-gold-dark dark:text-gold-light transition-colors">
               <span className="hidden sm:inline">{expanded ? 'Hide details' : 'View details'}</span>
               <ChevronDown
                 size={18}
@@ -170,19 +170,19 @@ const ExperienceCard: React.FC<{
               transition={{ duration: 0.35, ease: 'easeInOut' }}
               className="overflow-hidden"
             >
-              <div className="pt-6 mt-5 border-t border-slate-200/50 dark:border-white/10">
+              <div className="pt-6 mt-5 border-t border-platinum-dark dark:border-[#304155]">
                 {/* Metrics row */}
                 <div className="grid grid-cols-3 gap-4 mb-6">
                   {experience.metrics.map((metric, metricIndex) => (
                     <div
                       key={metricIndex}
-                      className="bg-slate-100/50 dark:bg-white/5 rounded-lg p-3 border border-slate-200/50 dark:border-white/10"
+                      className="bg-slate-100/50 dark:bg-white/5 rounded-md p-3 border border-platinum-dark dark:border-[#304155]"
                     >
                       <div className="flex items-center space-x-2 mb-1">
                         {metric.icon}
                         <span className="text-slate-900 dark:text-white font-bold">{metric.value}</span>
                       </div>
-                      <div className="text-slate-500 dark:text-slate-400 text-xs leading-tight">{metric.label}</div>
+                      <div className="text-slate-500 dark:text-[#AAB7C5] text-xs leading-tight">{metric.label}</div>
                     </div>
                   ))}
                 </div>
@@ -191,8 +191,8 @@ const ExperienceCard: React.FC<{
                 <ul className="space-y-3 mb-6">
                   {experience.achievements.map((achievement, achievementIndex) => (
                     <li key={achievementIndex} className="flex items-start space-x-3">
-                      <div className="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 flex-shrink-0"></div>
-                      <span className="text-slate-600 dark:text-slate-300 leading-relaxed text-sm">{achievement}</span>
+                      <div className="w-1.5 h-1.5 bg-gold rounded-full mt-2 flex-shrink-0"></div>
+                      <span className="text-slate-600 dark:text-[#AAB7C5] leading-relaxed text-sm">{achievement}</span>
                     </li>
                   ))}
                 </ul>
@@ -202,7 +202,7 @@ const ExperienceCard: React.FC<{
                   {experience.technologies.map((tech, techIndex) => (
                     <span
                       key={techIndex}
-                      className="px-3 py-1 bg-blue-600/20 text-blue-600 rounded-full text-xs border border-blue-600/30"
+                      className="px-3 py-1 bg-gold/20 text-gold-dark dark:text-gold-light rounded-sm text-xs border border-gold/30"
                     >
                       {tech}
                     </span>
@@ -234,9 +234,9 @@ const Experience: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-6">
-            Professional <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">Experience</span>
+            Professional <span className="text-gold-dark dark:text-gold-light">Experience</span>
           </h2>
-          <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+          <p className="text-xl text-slate-600 dark:text-[#AAB7C5] max-w-3xl mx-auto">
             18+ years of strategic leadership in IT, driving digital transformation
             and innovation across financial institutions and technology companies
           </p>
@@ -247,7 +247,7 @@ const Experience: React.FC = () => {
           {/* Vertical rail */}
           <div
             aria-hidden="true"
-            className="absolute left-5 sm:left-7 -translate-x-1/2 top-1 bottom-1 w-0.5 bg-gradient-to-b from-blue-500 via-indigo-500 to-violet-500 opacity-60 dark:opacity-50"
+            className="absolute left-5 sm:left-7 -translate-x-1/2 top-1 bottom-1 w-0.5 bg-slate-300 dark:bg-slate-600"
           />
 
           {experienceData.map((experience, index) => (
@@ -262,17 +262,17 @@ const Experience: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.8 }}
           className="text-center mt-16"
         >
-          <div className="bg-gradient-to-r from-blue-600/20 via-indigo-600/20 to-violet-600/20 rounded-2xl p-8 border border-indigo-500/30 max-w-3xl mx-auto">
+          <div className="bg-white dark:bg-navy-light rounded-md p-8 border border-platinum-dark dark:border-[#304155] border-l-4 border-l-gold max-w-3xl mx-auto">
             <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
               Selectively exploring executive technology leadership mandates
             </h3>
-            <p className="text-slate-600 dark:text-slate-300 mb-6 max-w-2xl mx-auto">
+            <p className="text-slate-600 dark:text-[#AAB7C5] mb-6 max-w-2xl mx-auto">
               Open to senior leadership roles and board-level advisory where security, cloud, and platform
               engineering are central to the business strategy.
             </p>
             <button
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-8 py-3 bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-fuchsia-700 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-indigo-900/30"
+              className="px-8 py-3 bg-navy text-white hover:bg-navy-light dark:bg-gold-light dark:text-navy dark:hover:bg-gold font-semibold rounded-sm tracking-wide transition-all duration-300"
             >
               Start a Conversation
             </button>

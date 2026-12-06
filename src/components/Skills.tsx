@@ -141,12 +141,12 @@ const Skills: React.FC = () => {
 
   const getColorClasses = (color: string) => {
     const colorMap = {
-      blue: { bg: 'bg-blue-600/20', border: 'border-blue-500/30', text: 'text-blue-600', progress: 'bg-blue-500' },
-      indigo: { bg: 'bg-indigo-600/20', border: 'border-indigo-500/30', text: 'text-indigo-600', progress: 'bg-indigo-500' },
-      violet: { bg: 'bg-violet-600/20', border: 'border-violet-500/30', text: 'text-violet-600', progress: 'bg-violet-500' },
-      cyan: { bg: 'bg-cyan-600/20', border: 'border-cyan-500/30', text: 'text-cyan-600', progress: 'bg-cyan-500' },
+      blue: { bg: 'bg-gold/20', border: 'border-gold/30', text: 'text-gold-dark', progress: 'bg-gold' },
+      indigo: { bg: 'bg-gold/20', border: 'border-gold/30', text: 'text-gold-dark', progress: 'bg-gold' },
+      violet: { bg: 'bg-gold/20', border: 'border-gold/30', text: 'text-gold-dark', progress: 'bg-gold' },
+      cyan: { bg: 'bg-gold/20', border: 'border-gold/30', text: 'text-gold-dark', progress: 'bg-gold' },
       teal: { bg: 'bg-teal-600/20', border: 'border-teal-500/30', text: 'text-teal-400', progress: 'bg-teal-500' },
-      sky: { bg: 'bg-sky-600/20', border: 'border-sky-500/30', text: 'text-sky-600', progress: 'bg-sky-500' }
+      sky: { bg: 'bg-gold/20', border: 'border-gold/30', text: 'text-gold-dark', progress: 'bg-gold' }
     };
     return colorMap[color as keyof typeof colorMap] || colorMap.blue;
   };
@@ -185,9 +185,9 @@ const Skills: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-6">
-            Technical <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">Expertise</span>
+            Technical <span className="text-gold-dark dark:text-gold-light">Expertise</span>
           </h2>
-          <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+          <p className="text-xl text-slate-600 dark:text-[#AAB7C5] max-w-3xl mx-auto">
             Comprehensive technical skills across cloud platforms, security, DevOps, 
             and leadership gained through 18+ years of hands-on experience
           </p>
@@ -198,14 +198,14 @@ const Skills: React.FC = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.7, delay: 0.1 }}
-          className="mb-12 bg-white/80 dark:bg-navy-light/70 backdrop-blur-md rounded-2xl p-6 lg:p-8 border border-slate-200/50 dark:border-white/10"
+          className="mb-12 bg-white dark:bg-navy-light rounded-md p-6 lg:p-8 border border-platinum-dark dark:border-[#304155]"
         >
           <div className="grid lg:grid-cols-5 gap-8 items-center">
             <div className="lg:col-span-2">
               <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
                 Capability Map
               </h3>
-              <p className="text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+              <p className="text-slate-600 dark:text-[#AAB7C5] leading-relaxed mb-5">
                 Relative depth across core domains — expressed as proficiency tiers,
                 not self-rated percentages.
               </p>
@@ -216,10 +216,10 @@ const Skills: React.FC = () => {
                   { tier: 'Proficient', desc: 'Operates effectively and guides others' }
                 ].map((t) => (
                   <li key={t.tier} className="flex items-start space-x-3">
-                    <span className="mt-1.5 w-2 h-2 rounded-full bg-gradient-to-r from-blue-600 to-violet-600 flex-shrink-0" />
+                    <span className="mt-1.5 w-2 h-2 rounded-full bg-gold flex-shrink-0" />
                     <span className="text-sm">
                       <span className="font-semibold text-slate-900 dark:text-white">{t.tier}</span>
-                      <span className="text-slate-500 dark:text-slate-400"> — {t.desc}</span>
+                      <span className="text-slate-500 dark:text-[#AAB7C5]"> — {t.desc}</span>
                     </span>
                   </li>
                 ))}
@@ -230,9 +230,8 @@ const Skills: React.FC = () => {
                 <RadarChart data={radarData} outerRadius="72%">
                   <defs>
                     <linearGradient id="radarGrad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stopColor="#2563eb" />
-                      <stop offset="55%" stopColor="#7c3aed" />
-                      <stop offset="100%" stopColor="#d946ef" />
+                      <stop offset="0%" stopColor="#B08D57" />
+<stop offset="100%" stopColor="#B08D57" />
                     </linearGradient>
                   </defs>
                   <PolarGrid stroke={gridColor} />
@@ -246,14 +245,14 @@ const Skills: React.FC = () => {
                   />
                   <Radar
                     dataKey="score"
-                    stroke="#6366f1"
+                    stroke="#B08D57"
                     strokeWidth={2}
                     fill="url(#radarGrad)"
                     fillOpacity={0.45}
                   />
                   <Tooltip
                     contentStyle={{
-                      background: isDark ? '#0A192F' : '#ffffff',
+                      background: isDark ? '#101C2C' : '#ffffff',
                       border: `1px solid ${isDark ? 'rgba(255,255,255,0.12)' : 'rgba(15,23,42,0.1)'}`,
                       borderRadius: 8,
                       color: isDark ? '#e2e8f0' : '#0f172a',
@@ -287,21 +286,21 @@ const Skills: React.FC = () => {
                     animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
                     transition={{ duration: 0.6, delay: index * 0.1 }}
                     onClick={() => setActiveCategory(category.id)}
-                    className={`w-full p-4 rounded-xl border transition-all duration-300 text-left ${
+                    className={`w-full p-4 rounded-md border transition-all duration-300 text-left ${
                       isActive 
                         ? `${colors.bg} ${colors.border} shadow-lg` 
-                        : 'bg-slate-100/50 dark:bg-navy-light/40 border-slate-200/50 dark:border-white/10 hover:border-slate-300/50'
+                        : 'bg-slate-100/50 dark:bg-navy-light/40 border-platinum-dark dark:border-[#304155] hover:border-platinum-dark/50'
                     }`}
                   >
                     <div className="flex items-center space-x-3">
-                      <div className={isActive ? colors.text : 'text-slate-500 dark:text-slate-400'}>
+                      <div className={isActive ? colors.text : 'text-slate-500 dark:text-[#AAB7C5]'}>
                         {category.icon}
                       </div>
                       <div>
-                        <div className={`font-semibold ${isActive ? 'text-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-300'}`}>
+                        <div className={`font-semibold ${isActive ? 'text-slate-900 dark:text-white' : 'text-slate-600 dark:text-[#AAB7C5]'}`}>
                           {category.title}
                         </div>
-                        <div className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                        <div className="text-sm text-slate-500 dark:text-[#AAB7C5] mt-1">
                           {category.skills.length} skills
                         </div>
                       </div>
@@ -319,7 +318,7 @@ const Skills: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="lg:col-span-3"
           >
-            <div className={`rounded-2xl p-8 border ${colorClasses.bg} ${colorClasses.border}`}>
+            <div className={`rounded-md p-8 border ${colorClasses.bg} ${colorClasses.border}`}>
               <div className="flex items-center space-x-4 mb-6">
                 <div className={colorClasses.text}>
                   {activeSkillCategory.icon}
@@ -328,7 +327,7 @@ const Skills: React.FC = () => {
                   <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
                     {activeSkillCategory.title}
                   </h3>
-                  <p className="text-slate-600 dark:text-slate-300">
+                  <p className="text-slate-600 dark:text-[#AAB7C5]">
                     {activeSkillCategory.description}
                   </p>
                 </div>
@@ -341,18 +340,18 @@ const Skills: React.FC = () => {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: index * 0.1 }}
-                    className="bg-slate-100/50 dark:bg-navy-light/40 rounded-lg p-6 border border-slate-200/50 dark:border-white/10"
+                    className="bg-slate-100/50 dark:bg-navy-light/40 rounded-md p-6 border border-platinum-dark dark:border-[#304155]"
                   >
                     <div className="flex justify-between items-start mb-3">
                       <div>
                         <h4 className="text-lg font-semibold text-slate-900 dark:text-white mb-1">
                           {skill.name}
                         </h4>
-                        <p className="text-slate-500 dark:text-slate-400 text-sm">
+                        <p className="text-slate-500 dark:text-[#AAB7C5] text-sm">
                           {skill.description}
                         </p>
                       </div>
-                      <div className={`text-sm font-semibold px-3 py-1 rounded-full border ${colorClasses.bg} ${colorClasses.border} ${colorClasses.text}`}>
+                      <div className={`text-sm font-semibold px-3 py-1 rounded-sm border ${colorClasses.bg} ${colorClasses.border} ${colorClasses.text}`}>
                         {getTier(skill.level).label}
                       </div>
                     </div>

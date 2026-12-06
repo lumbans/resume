@@ -157,44 +157,44 @@ const ProjectCard: React.FC<{ project: Project; index: number; inView: boolean }
       initial={{ opacity: 0, y: 30 }}
       animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
       transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
-      className="bg-white/80 dark:bg-navy-light/70 backdrop-blur-md rounded-2xl border border-slate-200/50 dark:border-white/10 hover:border-blue-500/30 transition-all duration-300 overflow-hidden"
+      className="bg-white dark:bg-navy-light rounded-md border border-platinum-dark dark:border-[#304155] hover:border-gold/30 transition-all duration-300 overflow-hidden"
     >
       <div className="p-8">
         {/* Header */}
         <div className="flex items-start justify-between mb-5 gap-4">
           <div className="flex items-start space-x-4">
-            <div className="flex-shrink-0 inline-flex items-center justify-center w-12 h-12 rounded-xl bg-blue-600/10 text-blue-600">
+            <div className="flex-shrink-0 inline-flex items-center justify-center w-12 h-12 rounded-md bg-gold/10 text-gold-dark dark:text-gold-light">
               {project.icon}
             </div>
             <div>
               <h3 className="text-xl lg:text-2xl font-bold text-slate-900 dark:text-white">
                 {project.title}
               </h3>
-              <div className="text-blue-600 font-medium text-sm mt-1">{project.context}</div>
+              <div className="text-gold-dark dark:text-gold-light font-medium text-sm mt-1">{project.context}</div>
             </div>
           </div>
-          <span className="flex-shrink-0 px-3 py-1 bg-blue-600/20 text-blue-600 rounded-full text-xs border border-blue-600/30 whitespace-nowrap">
+          <span className="flex-shrink-0 px-3 py-1 bg-gold/20 text-gold-dark dark:text-gold-light rounded-sm text-xs border border-gold/30 whitespace-nowrap">
             {project.category}
           </span>
         </div>
 
         {/* Problem & Objective (always visible) */}
         <div className="grid sm:grid-cols-2 gap-4 mb-6">
-          <div className="bg-slate-100/50 dark:bg-white/5 rounded-lg p-4 border border-slate-200/50 dark:border-white/10">
+          <div className="bg-slate-100/50 dark:bg-white/5 rounded-md p-4 border border-platinum-dark dark:border-[#304155]">
             <div className="flex items-center space-x-2 text-sm font-semibold text-slate-900 dark:text-white mb-2">
-              <Target size={16} className="text-violet-600" />
+              <Target size={16} className="text-gold-dark dark:text-gold-light" />
               <span>Problem</span>
             </div>
-            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+            <p className="text-slate-600 dark:text-[#AAB7C5] text-sm leading-relaxed">
               {project.problem}
             </p>
           </div>
-          <div className="bg-slate-100/50 dark:bg-white/5 rounded-lg p-4 border border-slate-200/50 dark:border-white/10">
+          <div className="bg-slate-100/50 dark:bg-white/5 rounded-md p-4 border border-platinum-dark dark:border-[#304155]">
             <div className="flex items-center space-x-2 text-sm font-semibold text-slate-900 dark:text-white mb-2">
-              <Compass size={16} className="text-indigo-600" />
+              <Compass size={16} className="text-gold-dark dark:text-gold-light" />
               <span>Objective</span>
             </div>
-            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+            <p className="text-slate-600 dark:text-[#AAB7C5] text-sm leading-relaxed">
               {project.objective}
             </p>
           </div>
@@ -205,12 +205,12 @@ const ProjectCard: React.FC<{ project: Project; index: number; inView: boolean }
           {project.outcomes.map((o) => (
             <div
               key={o.label}
-              className="text-center bg-gradient-to-br from-blue-600/10 to-violet-600/10 rounded-lg p-4 border border-blue-500/20"
+              className="text-center bg-white dark:bg-navy-light rounded-md p-4 border border-platinum-dark dark:border-[#304155]"
             >
-              <div className="text-2xl font-bold bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">
+              <div className="text-2xl font-bold text-gold-dark dark:text-gold-light">
                 {o.value}
               </div>
-              <div className="text-xs text-slate-500 dark:text-slate-400 mt-1">{o.label}</div>
+              <div className="text-xs text-slate-500 dark:text-[#AAB7C5] mt-1">{o.label}</div>
             </div>
           ))}
         </div>
@@ -219,7 +219,7 @@ const ProjectCard: React.FC<{ project: Project; index: number; inView: boolean }
         <button
           onClick={() => setExpanded((v) => !v)}
           aria-expanded={expanded}
-          className="inline-flex items-center space-x-2 text-blue-600 font-semibold hover:text-blue-700 dark:hover:text-blue-400 transition-colors"
+          className="inline-flex items-center space-x-2 text-gold-dark dark:text-gold-light font-semibold hover:text-gold-dark dark:hover:text-gold-light transition-colors"
         >
           <span>{expanded ? 'Hide solution & lessons' : 'View solution architecture & lessons'}</span>
           <ChevronDown
@@ -239,18 +239,18 @@ const ProjectCard: React.FC<{ project: Project; index: number; inView: boolean }
               transition={{ duration: 0.35, ease: 'easeInOut' }}
               className="overflow-hidden"
             >
-              <div className="pt-6 mt-6 border-t border-slate-200/50 dark:border-white/10 space-y-6">
+              <div className="pt-6 mt-6 border-t border-platinum-dark dark:border-[#304155] space-y-6">
                 {/* Solution */}
                 <div>
                   <div className="flex items-center space-x-2 text-sm font-semibold text-slate-900 dark:text-white mb-3">
-                    <Layers size={16} className="text-cyan-600" />
+                    <Layers size={16} className="text-gold-dark dark:text-gold-light" />
                     <span>Solution Architecture</span>
                   </div>
                   <ul className="space-y-2">
                     {project.solution.map((s, i) => (
                       <li key={i} className="flex items-start space-x-3">
-                        <div className="w-1.5 h-1.5 bg-blue-400 rounded-full mt-2 flex-shrink-0" />
-                        <span className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+                        <div className="w-1.5 h-1.5 bg-gold rounded-full mt-2 flex-shrink-0" />
+                        <span className="text-slate-600 dark:text-[#AAB7C5] text-sm leading-relaxed">
                           {s}
                         </span>
                       </li>
@@ -267,7 +267,7 @@ const ProjectCard: React.FC<{ project: Project; index: number; inView: boolean }
                     {project.technologies.map((t) => (
                       <span
                         key={t}
-                        className="px-3 py-1 bg-slate-200/50 dark:bg-white/5 text-slate-600 dark:text-slate-300 rounded text-xs border border-slate-300/30 dark:border-white/10"
+                        className="px-3 py-1 bg-slate-200/50 dark:bg-white/5 text-slate-600 dark:text-[#AAB7C5] rounded text-xs border border-platinum-dark/30 dark:border-[#304155]"
                       >
                         {t}
                       </span>
@@ -276,12 +276,12 @@ const ProjectCard: React.FC<{ project: Project; index: number; inView: boolean }
                 </div>
 
                 {/* Lessons */}
-                <div className="bg-gradient-to-r from-blue-600/10 via-indigo-600/10 to-violet-600/10 rounded-lg p-4 border border-blue-500/20">
+                <div className="bg-white dark:bg-navy-light rounded-md p-4 border border-platinum-dark dark:border-[#304155]">
                   <div className="flex items-start space-x-3">
-                    <Lightbulb className="text-blue-600 mt-0.5 flex-shrink-0" size={16} />
+                    <Lightbulb className="text-gold-dark dark:text-gold-light mt-0.5 flex-shrink-0" size={16} />
                     <div>
-                      <div className="text-sm font-semibold text-blue-600 mb-1">Lessons Learned</div>
-                      <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+                      <div className="text-sm font-semibold text-gold-dark dark:text-gold-light mb-1">Lessons Learned</div>
+                      <p className="text-slate-600 dark:text-[#AAB7C5] text-sm leading-relaxed">
                         {project.lessons}
                       </p>
                     </div>
@@ -311,11 +311,11 @@ const Projects: React.FC = () => {
         >
           <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-6">
             Featured{' '}
-            <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">
+            <span className="text-gold-dark dark:text-gold-light">
               Projects
             </span>
           </h2>
-          <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+          <p className="text-xl text-slate-600 dark:text-[#AAB7C5] max-w-3xl mx-auto">
             Strategic initiatives framed as case studies — the problem, the objective,
             the architecture, the outcome, and what each one taught.
           </p>
@@ -333,8 +333,8 @@ const Projects: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-14"
         >
-          <div className="inline-flex items-center space-x-2 text-slate-500 dark:text-slate-400">
-            <TrendingUp size={18} className="text-blue-600" />
+          <div className="inline-flex items-center space-x-2 text-slate-500 dark:text-[#AAB7C5]">
+            <TrendingUp size={18} className="text-gold-dark dark:text-gold-light" />
             <span className="text-sm">
               Additional case studies available on request during conversations.
             </span>

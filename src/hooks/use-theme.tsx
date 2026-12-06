@@ -38,7 +38,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     const media = window.matchMedia('(prefers-color-scheme: dark)');
     const handler = (e: MediaQueryListEvent) => {
       try {
-        if (localStorage.getItem('theme')) return;
+        if (localStorage.getItem("theme")) return;
       } catch {
         /* ignore */
       }

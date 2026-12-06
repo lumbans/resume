@@ -96,9 +96,9 @@ const Contact: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-slate-900 dark:text-white mb-4">
-            Let's <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">Connect</span>
+            Let's <span className="text-gold-dark dark:text-gold-light">Connect</span>
           </h2>
-          <p className="text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">
+          <p className="text-slate-500 dark:text-[#AAB7C5] max-w-2xl mx-auto">
             Open to strategic conversations around cloud, DevSecOps,
             digital transformation, and technology leadership.
           </p>
@@ -111,13 +111,13 @@ const Contact: React.FC = () => {
             animate={inView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <div className="bg-white dark:bg-navy-light rounded-2xl p-8 border border-slate-200 dark:border-white/10">
+            <div className="bg-white dark:bg-navy-light rounded-md p-8 border border-slate-200 dark:border-[#304155]">
               <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-6">
                 Send a Message
               </h3>
 
               {submitStatus === 'success' && (
-                <div className="mb-6 p-4 bg-green-600/20 border border-green-500/30 rounded-lg flex items-center space-x-3">
+                <div className="mb-6 p-4 bg-green-600/20 border border-green-500/30 rounded-md flex items-center space-x-3">
                   <CheckCircle className="text-green-600" size={20} />
                   <span className="text-green-600">
                     Message sent successfully.
@@ -126,7 +126,7 @@ const Contact: React.FC = () => {
               )}
 
               {submitStatus === 'error' && (
-                <div className="mb-6 p-4 bg-red-600/20 border border-red-500/30 rounded-lg flex items-center space-x-3">
+                <div className="mb-6 p-4 bg-red-600/20 border border-red-500/30 rounded-md flex items-center space-x-3">
                   <AlertCircle className="text-red-600" size={20} />
                   <span className="text-red-600">
                     Something went wrong. Please try again.
@@ -153,7 +153,7 @@ const Contact: React.FC = () => {
                   value={formData.name}
                   onChange={handleInputChange}
                   placeholder="Full Name"
-                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-white/10 rounded-lg text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-[#304155] rounded-md text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-gold"
                 />
 
                 <input
@@ -164,7 +164,7 @@ const Contact: React.FC = () => {
                   value={formData.email}
                   onChange={handleInputChange}
                   placeholder="Email Address"
-                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-white/10 rounded-lg text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-[#304155] rounded-md text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-gold"
                 />
 
                 <input
@@ -175,7 +175,7 @@ const Contact: React.FC = () => {
                   value={formData.subject}
                   onChange={handleInputChange}
                   placeholder="Subject"
-                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-white/10 rounded-lg text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-[#304155] rounded-md text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-gold"
                 />
 
                 <textarea
@@ -186,13 +186,13 @@ const Contact: React.FC = () => {
                   value={formData.message}
                   onChange={handleInputChange}
                   placeholder="Your Message"
-                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-white/10 rounded-lg text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-blue-500 resize-none"
+                  className="w-full px-4 py-3 bg-slate-100 dark:bg-navy border border-slate-200 dark:border-[#304155] rounded-md text-slate-900 dark:text-white dark:placeholder-slate-400 focus:outline-none focus:border-gold resize-none"
                 />
 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-3 bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-fuchsia-700 disabled:opacity-50 text-white font-semibold rounded-lg flex items-center justify-center space-x-2 transition-all"
+                  className="w-full py-3 bg-navy text-white hover:bg-navy-light dark:bg-gold-light dark:text-navy dark:hover:bg-gold font-semibold rounded-sm tracking-wide disabled:opacity-50 flex items-center justify-center space-x-2 transition-all"
                 >
                   {isSubmitting ? (
                     <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white" />
@@ -214,63 +214,63 @@ const Contact: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="space-y-6"
           >
-            <div className="bg-white dark:bg-navy-light rounded-2xl p-8 border border-slate-200 dark:border-white/10">
+            <div className="bg-white dark:bg-navy-light rounded-md p-8 border border-slate-200 dark:border-[#304155]">
               <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-6">
                 Contact Information
               </h3>
 
               <div className="space-y-4">
                 <div className="flex items-center space-x-4">
-                  <Mail className="text-blue-600" size={22} />
+                  <Mail className="text-gold-dark dark:text-gold-light" size={22} />
                   <a
                     href="mailto:lumban.sopian@msn.com"
-                    className="text-blue-600 hover:underline"
+                    className="text-gold-dark dark:text-gold-light hover:underline"
                   >
                     lumban.sopian@msn.com
                   </a>
                 </div>
 
                 <div className="flex items-center space-x-4">
-                  <Linkedin className="text-blue-600" size={22} />
+                  <Linkedin className="text-gold-dark dark:text-gold-light" size={22} />
                   <a
                     href="https://www.linkedin.com/in/lumbans"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 hover:underline"
+                    className="text-gold-dark dark:text-gold-light hover:underline"
                   >
                     linkedin.com/in/lumbans
                   </a>
                 </div>
 
                 <div className="flex items-center space-x-4">
-                  <Github className="text-slate-600 dark:text-slate-300" size={22} />
+                  <Github className="text-slate-600 dark:text-[#AAB7C5]" size={22} />
                   <a
                     href="https://github.com/lumbans"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-blue-600 hover:underline"
+                    className="text-gold-dark dark:text-gold-light hover:underline"
                   >
                     github.com/lumbans
                   </a>
                 </div>
 
                 <div className="flex items-center space-x-4">
-                  <MapPin className="text-blue-600" size={22} />
-                  <span className="text-slate-500 dark:text-slate-400">
+                  <MapPin className="text-gold-dark dark:text-gold-light" size={22} />
+                  <span className="text-slate-500 dark:text-[#AAB7C5]">
                     Tangerang, Indonesia
                   </span>
                 </div>
               </div>
             </div>
 
-            <div className="bg-blue-600/10 border border-blue-500/30 rounded-2xl p-6">
+            <div className="bg-gold/10 border border-gold/30 rounded-md p-6">
               <div className="flex items-center space-x-3 mb-3">
-                <Clock className="text-blue-600" size={20} />
+                <Clock className="text-gold-dark dark:text-gold-light" size={20} />
                 <span className="text-slate-900 dark:text-white font-medium">
                   Response Time
                 </span>
               </div>
-              <p className="text-slate-500 dark:text-slate-400 text-sm">
+              <p className="text-slate-500 dark:text-[#AAB7C5] text-sm">
                 Typical response within 24–48 hours.
               </p>
             </div>

@@ -60,9 +60,9 @@ const Testimonials: React.FC = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-6">
-            <span className="bg-gradient-to-r from-blue-600 via-violet-600 to-fuchsia-600 bg-clip-text text-transparent">Recommendations</span>
+            <span className="text-gold-dark dark:text-gold-light">Recommendations</span>
           </h2>
-          <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+          <p className="text-xl text-slate-600 dark:text-[#AAB7C5] max-w-3xl mx-auto">
             Endorsements from leaders, peers, and teams across banking, fintech, and
             technology.
           </p>
@@ -76,15 +76,15 @@ const Testimonials: React.FC = () => {
                 initial={{ opacity: 0, y: 30 }}
                 animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
                 transition={{ duration: 0.5, delay: index * 0.1, ease: 'easeOut' }}
-                className="bg-white/80 dark:bg-navy-light/70 backdrop-blur-md rounded-2xl p-8 border border-slate-200/50 dark:border-white/10 hover:border-blue-500/30 transition-all duration-300 flex flex-col"
+                className="bg-white dark:bg-navy-light rounded-md p-8 border border-platinum-dark dark:border-[#304155] hover:border-gold/30 transition-all duration-300 flex flex-col"
               >
-                <Quote className="text-blue-600 mb-4" size={28} />
+                <Quote className="text-gold-dark dark:text-gold-light mb-4" size={28} />
                 <p className="text-slate-700 dark:text-slate-200 leading-relaxed mb-6 flex-grow">
                   &ldquo;{t.quote}&rdquo;
                 </p>
                 <div>
                   <div className="text-slate-900 dark:text-white font-semibold">{t.name}</div>
-                  <div className="text-blue-600 text-sm">{t.title}</div>
+                  <div className="text-gold-dark dark:text-gold-light text-sm">{t.title}</div>
                 </div>
               </motion.div>
             ))}
@@ -94,9 +94,9 @@ const Testimonials: React.FC = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{ duration: 0.5, ease: 'easeOut' }}
-            className="max-w-2xl mx-auto text-center bg-gradient-to-r from-blue-600/20 via-indigo-600/20 to-violet-600/20 rounded-2xl p-10 border border-indigo-500/30"
+            className="max-w-2xl mx-auto text-center bg-white dark:bg-navy-light rounded-md p-10 border border-platinum-dark dark:border-[#304155] border-l-4 border-l-gold"
           >
-            <Quote className="mx-auto text-blue-600 mb-4" size={36} />
+            <Quote className="mx-auto text-gold-dark dark:text-gold-light mb-4" size={36} />
             <p className="text-slate-700 dark:text-slate-200 text-lg leading-relaxed mb-8">
               Colleagues, executives, and engineering teams I&rsquo;ve worked with have
               shared recommendations on LinkedIn. References are available on request.
@@ -105,7 +105,7 @@ const Testimonials: React.FC = () => {
               href="https://www.linkedin.com/in/lumbans"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center space-x-2 px-8 py-3 bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-700 hover:to-fuchsia-700 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-indigo-900/30"
+              className="inline-flex items-center space-x-2 px-8 py-3 bg-navy text-white hover:bg-navy-light dark:bg-gold-light dark:text-navy dark:hover:bg-gold font-semibold rounded-sm tracking-wide transition-all duration-300"
             >
               <Linkedin size={18} />
               <span>Read recommendations on LinkedIn</span>
